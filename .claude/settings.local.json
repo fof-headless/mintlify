@@ -13,7 +13,8 @@
       "Bash(command -v gh)",
       "Bash(brew install *)",
       "Bash(gh auth *)",
-      "Bash(echo \"count: $\\(grep -c '\"[^\"]*\\\\.md[^x\"]' docs.json\\)\")"
+      "Bash(echo \"count: $\\(grep -c '\"[^\"]*\\\\.md[^x\"]' docs.json\\)\")",
+      "Bash(python3 *)"
     ]
   }
 }
