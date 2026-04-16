@@ -29,7 +29,7 @@ For order-placement endpoints, always pass a unique `poNumber` (purchase order n
 - A successful `poNumber` cannot be reused. However, you can reuse a `poNumber` from a **cancelled** order.
 
 <Warning>
-  Sending the same `poNumber` for a completed order will result in an error. Always store your `poNumber` values and the corresponding `orderID` from the response.
+ Sending the same `poNumber` for a completed order will result in an error. Always store your `poNumber` values and the corresponding `orderID` from the response.
 </Warning>
 
 ## Sandbox environment
@@ -73,21 +73,21 @@ When your account's base currency differs from a product's native currency, Plum
 Before switching from sandbox to production, complete the following steps:
 
 <Steps>
-  <Step title="Grant production access">
-    Create user profiles in the Plum dashboard for every team member who needs access. Assign roles, whitelist IP addresses, and enable two-factor authentication.
-  </Step>
-  <Step title="Fund your wallet">
-    Recharge your Plum virtual wallet with sufficient funds to cover anticipated reward disbursements. Set up low-balance alerts to avoid failed transactions.
-  </Step>
-  <Step title="Swap credentials and URLs">
-    Replace your sandbox Client ID, Secret ID, and base URL with your production credentials. Verify that all endpoint URLs point to `https://accounts.xoxoday.com/chef`.
-  </Step>
-  <Step title="Configure production webhooks">
-    Register your production webhook endpoint URL in the Plum dashboard. Confirm that your server can receive HTTPS POST requests and responds with an HTTP `200` acknowledgement.
-  </Step>
-  <Step title="Verify end-to-end flows">
-    Place a small test order in production to confirm authentication, order placement, and webhook delivery all work correctly before opening your integration to users.
-  </Step>
+ <Step title="Grant production access">
+ Create user profiles in the Plum dashboard for every team member who needs access. Assign roles, whitelist IP addresses, and enable two-factor authentication.
+ </Step>
+ <Step title="Fund your wallet">
+ Recharge your Plum virtual wallet with sufficient funds to cover anticipated reward disbursements. Set up low-balance alerts to avoid failed transactions.
+ </Step>
+ <Step title="Swap credentials and URLs">
+ Replace your sandbox Client ID, Secret ID, and base URL with your production credentials. Verify that all endpoint URLs point to `https://accounts.xoxoday.com/chef`.
+ </Step>
+ <Step title="Configure production webhooks">
+ Register your production webhook endpoint URL in the Plum dashboard. Confirm that your server can receive HTTPS POST requests and responds with an HTTP `200` acknowledgement.
+ </Step>
+ <Step title="Verify end-to-end flows">
+ Place a small test order in production to confirm authentication, order placement, and webhook delivery all work correctly before opening your integration to users.
+ </Step>
 </Steps>
 
 ## Best practices summary

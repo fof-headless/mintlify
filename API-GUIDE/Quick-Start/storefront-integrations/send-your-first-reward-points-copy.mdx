@@ -17,12 +17,12 @@ Xoxoday will call the client’s Point Balance API to fetch the end user’s ava
 2. Validate auth_token and return JSON only. Expected response schema (sample):
 
 ```json
-{  
-  "status": "1",  
-  "data": {  
-    "unique_id": "DB123",  
-    "points": "400"  
-  }  
+{ 
+ "status": "1", 
+ "data": { 
+ "unique_id": "DB123", 
+ "points": "400" 
+ } 
 }
 ```
 
@@ -36,13 +36,13 @@ The Update Redemption Transaction API allows Xoxoday to post redemption informat
 1. Endpoint accepts POST JSON with redemption details, e.g.:
 
 ```json
-{  
-  "unique_id":"TTEO32S99ERCL",  
-  "auth_token":"<token>",  
-  "total_points_redeemed": 348.5,  
-  "order_id":"AB1890082790",  
-  "order_date": 1693995688,  
-  "orderData":[ ... ]  
+{ 
+ "unique_id":"TTEO32S99ERCL", 
+ "auth_token":"<token>", 
+ "total_points_redeemed": 348.5, 
+ "order_id":"AB1890082790", 
+ "order_date": 1693995688, 
+ "orderData":[ ... ] 
 }
 ```
 
@@ -50,11 +50,11 @@ The Update Redemption Transaction API allows Xoxoday to post redemption informat
 
 ```json
 {
-  "status": "1",
-  "message": "Successfully updated",
-  "data": {
-    "order_id": "12345"
-  }
+ "status": "1",
+ "message": "Successfully updated",
+ "data": {
+ "order_id": "12345"
+ }
 }
 ```
 
@@ -70,14 +70,14 @@ The Get Profile API is used to verify account information and prevent fraud at t
 
 ```json
 {
-  "status": 1,
-  "message": "Successfully loaded user's data",
-  "user_data": {
-    "unique_id": "22816281",
-    "email": "john.doe@example.com",
-    "first_name": "John",
-    "phone": "+1-1234567890"
-  }
+ "status": 1,
+ "message": "Successfully loaded user's data",
+ "user_data": {
+ "unique_id": "22816281",
+ "email": "john.doe@example.com",
+ "first_name": "John",
+ "phone": "+1-1234567890"
+ }
 }
 ```
 
@@ -95,12 +95,12 @@ The RefundAPI allows clients to automate the refund process for their users. It 
 
 ```json
 {
-  "status": "1",
-  "message": "Successfully updated",
-  "data": {
-    "transaction_id": "AB1890082790",
-    "points": "200"
-  }
+ "status": "1",
+ "message": "Successfully updated",
+ "data": {
+ "transaction_id": "AB1890082790",
+ "points": "200"
+ }
 }
 ```
 
@@ -118,24 +118,24 @@ During your SSO flow, call Xoxoday SSO Redemption API with user_input and tpd (i
 
 ```json
 {
-  "user_input": "john.doe@example.com",
-  "tpd": {
-    "auth_token": "Your own key",
-    "unique_id": "736517181",
-    "email": {
-      "default_value": "john.doe@example.com",
-      "editable": true,
-      "hidden": false,
-      "support_alternate": true
-    },
-    "phone": {
-      "default_value": "987654321",
-      "phone_code": "+91",
-      "editable": false,
-      "hidden": false
-    },
-    "otp": "primary_email"
-  }
+ "user_input": "john.doe@example.com",
+ "tpd": {
+ "auth_token": "Your own key",
+ "unique_id": "736517181",
+ "email": {
+ "default_value": "john.doe@example.com",
+ "editable": true,
+ "hidden": false,
+ "support_alternate": true
+ },
+ "phone": {
+ "default_value": "987654321",
+ "phone_code": "+91",
+ "editable": false,
+ "hidden": false
+ },
+ "otp": "primary_email"
+ }
 }
 ```
 

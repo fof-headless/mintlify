@@ -2,7 +2,7 @@
 title: "Get Profile API"
 description: "The Get Profile API is used to verify account information and prevent fraud at the time of checkout. This API provides a second layer of account verification before the reward is sent, ensuring a seamless and secure customer experience."
 ---
-## ⚠️ Important:
+## Important:
 
 1. This API must be implemented and hosted by the client.
 2. Xoxoday will consume this API whenever a redemption takes place.
@@ -26,37 +26,37 @@ description: "The Get Profile API is used to verify account information and prev
 
 ### Sample Request Schema
 
-| Parameter    | Type   | Description                                                                                       |
+| Parameter | Type | Description |
 | ------------ | ------ | ------------------------------------------------------------------------------------------------- |
-| `unique_id`  | String | Unique identifier of a user (sent by Xoxoday in the SSO redirection request).                     |
+| `unique_id` | String | Unique identifier of a user (sent by Xoxoday in the SSO redirection request). |
 | `auth_token` | String | Authorization value provided by the client during SSO redirection. Used by Xoxoday for API calls. |
 
 ### Sample Response
 
 ```json
 {
-    "status": 1,
-    "message": "Successfully loaded user's data",
-    "user_data": {
-        "unique_id": "22816281",
-        "company_email_id": "dwightschrute@dundlermifflin.com",
-        "first_name": "Dwight",
-        "last_name": "Schrute",
-        "mobile_number": "+1-123456789"
-    }
+ "status": 1,
+ "message": "Successfully loaded user's data",
+ "user_data": {
+ "unique_id": "22816281",
+ "company_email_id": "dwightschrute@dundlermifflin.com",
+ "first_name": "Dwight",
+ "last_name": "Schrute",
+ "mobile_number": "+1-123456789"
+ }
 }
 ```
 
 ### Schema Response Schema
 
-| Parameters                 | Description                   |
+| Parameters | Description |
 | -------------------------- | ----------------------------- |
-| status                     | 1 = successful / 0 = failure  |
-| user_data.unique_id        | Unique identifier of the user |
-| user_data.company_email_id | Email address of the user     |
-| user_data.first_name       | First name of the user        |
-| user_data.last_name        | Last name of the user         |
-| user_data.mobile_number    | Mobile number of the user     |
+| status | 1 = successful / 0 = failure |
+| user_data.unique_id | Unique identifier of the user |
+| user_data.company_email_id | Email address of the user |
+| user_data.first_name | First name of the user |
+| user_data.last_name | Last name of the user |
+| user_data.mobile_number | Mobile number of the user |
 
 ## Implementation Notes
 

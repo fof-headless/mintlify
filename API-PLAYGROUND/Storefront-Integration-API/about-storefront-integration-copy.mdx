@@ -5,7 +5,7 @@ description: "This article briefly introduces Xoxoday's Storefront Integration"
 
 # Marketplace Integration
 
-With Xoxoday's Strorefront Integration, you can simply allow your users to be re-directed into Xoxoday's storefront/ marketplace.  Here you can simply provide SSO (Single Sign On) or SAML based authentication for your users to seamlessly login into Xoxoday's hosted Storefront.
+With Xoxoday's Strorefront Integration, you can simply allow your users to be re-directed into Xoxoday's storefront/ marketplace. Here you can simply provide SSO (Single Sign On) or SAML based authentication for your users to seamlessly login into Xoxoday's hosted Storefront.
 
 Below are the advantages the **_Storefront integration_** has to offer that you may want to consider:
 
@@ -28,16 +28,16 @@ Method: `GET`
 
 | Query Params | Sample Data | Required in Response | Desc |
 | --- | --- | --- | --- |
-| userId | jsmth23 | ✅ | UUID is a unique userID passed to Xoxoday during the SSO session, which Xoxoday will use to query with. |
-| availableAmount | 8925.15 | ✅ | Available Points accrued by the user are available to be spent for redemptions. |
-| Currency units | USD | ✅ | The currency of the points value of the above. |
-| WalletID | Wellness Wallet {string} |  | This parameter is useful in case you have multiple wallets in your module that the end user accrues points.  For Example, something like a wellness wallet, and learning wallet, |
+| userId | jsmth23 | | UUID is a unique userID passed to Xoxoday during the SSO session, which Xoxoday will use to query with. |
+| availableAmount | 8925.15 | | Available Points accrued by the user are available to be spent for redemptions. |
+| Currency units | USD | | The currency of the points value of the above. |
+| WalletID | Wellness Wallet {string} | | This parameter is useful in case you have multiple wallets in your module that the end user accrues points. For Example, something like a wellness wallet, and learning wallet, |
 
 ### Sample Response Body (Imp Params)
 
 ```Text json
 {
-			"userId":"jsmth23",  // a uniqueID of the user/employee.
+			"userId":"jsmth23", // a uniqueID of the user/employee.
 			"walletId":"Wellness Wallet", //Optional, walletID if multiple wallets are involved.
 			"availableAmount":"8925.15", //Points currency available to spend
 			"currency":"USD" //currency unit of the available points currency
@@ -72,7 +72,7 @@ XoxodayTransactionId : "1703475", // this is the orderID of Xoxoday
 
 ^^ Highlights only important parameters we send in a request.
 
-> 👍 Xoxoday will send the points (totalOrderAmount)\_ and additionally orderDetails, along with ProductDetails.
+> Xoxoday will send the points (totalOrderAmount)\_ and additionally orderDetails, along with ProductDetails.
 
 ### Sample Response Body
 
@@ -80,7 +80,7 @@ XoxodayTransactionId : "1703475", // this is the orderID of Xoxoday
 "TxnID" : "531661", //this is a Txn ID generated at your end that Xoxoday will persist to be used for RefundAPI 
 ```
 
-> 👍 About TXNID
+> About TXNID
 >
 > TransactionID is something Xoxoday will persist on our end, and will be used to refund (if need be in the future) for reversal/refund of points.
 >
@@ -96,29 +96,29 @@ Method: `GET`
 
 | Query Params | Sample Data | Required in Response | Desc |
 | --- | --- | --- | --- |
-| UUID | jsmth23 | ✅ | UUID is a unique userID passed to Xoxoday during the SSO session, which Xoxoday will use to query with. |
-| firstName | John | ✅ | First Name of the user |
-| lastName | Smith | ✅ | Last Name of the User |
-| email address | [user@email.com](mailto:user@email.com) | ✅ | email address of the user |
-| Country | United States |  | Country data field or equivalent from HRMS. |
-| Phone Number | \+1 415342234 |  | Phone number of the employee |
+| UUID | jsmth23 | | UUID is a unique userID passed to Xoxoday during the SSO session, which Xoxoday will use to query with. |
+| firstName | John | | First Name of the user |
+| lastName | Smith | | Last Name of the User |
+| email address | [user@email.com](mailto:user@email.com) | | email address of the user |
+| Country | United States | | Country data field or equivalent from HRMS. |
+| Phone Number | \+1 415342234 | | Phone number of the employee |
 
 ### Sample Response Body
 
 ```json
 {
-        "userId": "cgrant1",
-        "firstName": "Carla",
-        "lastName": "Grant",
-        "country": "United States",
-        "email": "carla@company.com",   
+ "userId": "cgrant1",
+ "firstName": "Carla",
+ "lastName": "Grant",
+ "country": "United States",
+ "email": "carla@company.com", 
 				"phone": "+1 415342234",
  }
 ```
 
 ^^Highlights only important parameters we expect.
 
-> 📘 Xoxoday can consume the FetchPoints API itself for profile information as well, if the  information we need to validate identity are available in the response
+> Xoxoday can consume the FetchPoints API itself for profile information as well, if the information we need to validate identity are available in the response
 
 ## RefundAPI:
 
@@ -142,7 +142,7 @@ Method: `POST`
 
 # All Xoxoday's requests are sent from the following IP addresses:
 
-> 🚧 ## All Xoxoday requests are sent from the following IP addresses:
+> ## All Xoxoday requests are sent from the following IP addresses:
 >
 > Staging:
 >
@@ -159,7 +159,7 @@ Method: `POST`
 > - 52.221.42.47
 > - 46.137.196.217
 
-> 🚧 ## All Xoxoday requests are sent from the following domain(s):
+> ## All Xoxoday requests are sent from the following domain(s):
 >
 > Staging:
 >

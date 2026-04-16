@@ -28,57 +28,57 @@ Creates a user-scoped access token from your company token. Use this user token 
 ### Request body parameters
 
 <ParamField body="userId" type="string" required>
-  The unique identifier of the user in your system for whom you want to create a token.
+ The unique identifier of the user in your system for whom you want to create a token.
 </ParamField>
 
 <ParamField body="email" type="string" required>
-  The email address associated with the user's Plum account.
+ The email address associated with the user's Plum account.
 </ParamField>
 
 ### Example request
 
 ```bash
 curl -X POST https://accounts.xoxoday.com/chef/v1/oauth/api/create-user-token \
-  -H "Authorization: Bearer YOUR_COMPANY_ACCESS_TOKEN" \
-  -H "X-Api-Key: YOUR_CLIENT_ID" \
-  -H "X-Secret-Key: YOUR_CLIENT_SECRET" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "userId": "user_001",
-    "email": "jane@yourcompany.com"
-  }'
+ -H "Authorization: Bearer YOUR_COMPANY_ACCESS_TOKEN" \
+ -H "X-Api-Key: YOUR_CLIENT_ID" \
+ -H "X-Secret-Key: YOUR_CLIENT_SECRET" \
+ -H "Content-Type: application/json" \
+ -d '{
+ "userId": "user_001",
+ "email": "jane@yourcompany.com"
+ }'
 ```
 
 ### Example response
 
 ```json
 {
-  "status": 1,
-  "message": "User token created successfully",
-  "data": {
-    "userToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
-    "tokenExpiry": 1692265307092,
-    "userId": "user_001"
-  }
+ "status": 1,
+ "message": "User token created successfully",
+ "data": {
+ "userToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+ "tokenExpiry": 1692265307092,
+ "userId": "user_001"
+ }
 }
 ```
 
 ### Response fields
 
 <ResponseField name="status" type="integer">
-  `1` for success, `0` for failure.
+ `1` for success, `0` for failure.
 </ResponseField>
 
 <ResponseField name="data.userToken" type="string">
-  The user-scoped access token. Use this token as the Bearer token in `fetch-points` and `send-points` requests for this user.
+ The user-scoped access token. Use this token as the Bearer token in `fetch-points` and `send-points` requests for this user.
 </ResponseField>
 
 <ResponseField name="data.tokenExpiry" type="integer">
-  Unix timestamp (milliseconds) when the user token expires.
+ Unix timestamp (milliseconds) when the user token expires.
 </ResponseField>
 
 <ResponseField name="data.userId" type="string">
-  The user identifier echoed back from the request.
+ The user identifier echoed back from the request.
 </ResponseField>
 
 ---
@@ -103,46 +103,46 @@ Retrieves the current Plum Points balance for the authenticated user.
 
 ```bash
 curl -X GET https://accounts.xoxoday.com/chef/v1/oauth/api/fetch-points \
-  -H "Authorization: Bearer USER_TOKEN" \
-  -H "X-Api-Key: YOUR_CLIENT_ID" \
-  -H "X-Secret-Key: YOUR_CLIENT_SECRET"
+ -H "Authorization: Bearer USER_TOKEN" \
+ -H "X-Api-Key: YOUR_CLIENT_ID" \
+ -H "X-Secret-Key: YOUR_CLIENT_SECRET"
 ```
 
 ### Example response
 
 ```json
 {
-  "status": 1,
-  "message": "Points fetched successfully",
-  "data": {
-    "userId": "user_001",
-    "pointsBalance": 1500,
-    "currency": "USD",
-    "lastUpdated": "2024-01-01T10:00:00.000Z"
-  }
+ "status": 1,
+ "message": "Points fetched successfully",
+ "data": {
+ "userId": "user_001",
+ "pointsBalance": 1500,
+ "currency": "USD",
+ "lastUpdated": "2024-01-01T10:00:00.000Z"
+ }
 }
 ```
 
 ### Response fields
 
 <ResponseField name="status" type="integer">
-  `1` for success, `0` for failure.
+ `1` for success, `0` for failure.
 </ResponseField>
 
 <ResponseField name="data.userId" type="string">
-  The user identifier for whom the balance was retrieved.
+ The user identifier for whom the balance was retrieved.
 </ResponseField>
 
 <ResponseField name="data.pointsBalance" type="integer">
-  The user's current Plum Points balance.
+ The user's current Plum Points balance.
 </ResponseField>
 
 <ResponseField name="data.currency" type="string">
-  The currency in which the points balance is denominated.
+ The currency in which the points balance is denominated.
 </ResponseField>
 
 <ResponseField name="data.lastUpdated" type="string">
-  ISO 8601 timestamp of when the balance was last updated.
+ ISO 8601 timestamp of when the balance was last updated.
 </ResponseField>
 
 ---
@@ -167,81 +167,81 @@ Sends Plum Points from your company account to a specific user. Points are deduc
 ### Request body parameters
 
 <ParamField body="recipientUserId" type="string" required>
-  The unique identifier of the user who will receive the points.
+ The unique identifier of the user who will receive the points.
 </ParamField>
 
 <ParamField body="recipientEmail" type="string" required>
-  The email address of the recipient user in the Plum system.
+ The email address of the recipient user in the Plum system.
 </ParamField>
 
 <ParamField body="points" type="integer" required>
-  The number of Plum Points to send. Must be a positive integer.
+ The number of Plum Points to send. Must be a positive integer.
 </ParamField>
 
 <ParamField body="referenceId" type="string" required>
-  A unique reference identifier for this transaction. Use a UUID to ensure idempotency. Store this value alongside the returned transaction ID.
+ A unique reference identifier for this transaction. Use a UUID to ensure idempotency. Store this value alongside the returned transaction ID.
 </ParamField>
 
 <ParamField body="note" type="string">
-  Optional message or reason for sending points. Visible to the recipient.
+ Optional message or reason for sending points. Visible to the recipient.
 </ParamField>
 
 ### Example request
 
 ```bash
 curl -X POST https://accounts.xoxoday.com/chef/v1/oauth/api/send-points \
-  -H "Authorization: Bearer YOUR_COMPANY_ACCESS_TOKEN" \
-  -H "X-Api-Key: YOUR_CLIENT_ID" \
-  -H "X-Secret-Key: YOUR_CLIENT_SECRET" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "recipientUserId": "user_001",
-    "recipientEmail": "jane@yourcompany.com",
-    "points": 500,
-    "referenceId": "ref-uuid-1234-5678",
-    "note": "Q4 performance award"
-  }'
+ -H "Authorization: Bearer YOUR_COMPANY_ACCESS_TOKEN" \
+ -H "X-Api-Key: YOUR_CLIENT_ID" \
+ -H "X-Secret-Key: YOUR_CLIENT_SECRET" \
+ -H "Content-Type: application/json" \
+ -d '{
+ "recipientUserId": "user_001",
+ "recipientEmail": "jane@yourcompany.com",
+ "points": 500,
+ "referenceId": "ref-uuid-1234-5678",
+ "note": "Q4 performance award"
+ }'
 ```
 
 ### Example response
 
 ```json
 {
-  "status": 1,
-  "message": "Points sent successfully",
-  "data": {
-    "transactionId": "TXN_20240101_001",
-    "referenceId": "ref-uuid-1234-5678",
-    "recipientUserId": "user_001",
-    "pointsSent": 500,
-    "remainingBalance": 9500,
-    "timestamp": "2024-01-01T10:00:00.000Z"
-  }
+ "status": 1,
+ "message": "Points sent successfully",
+ "data": {
+ "transactionId": "TXN_20240101_001",
+ "referenceId": "ref-uuid-1234-5678",
+ "recipientUserId": "user_001",
+ "pointsSent": 500,
+ "remainingBalance": 9500,
+ "timestamp": "2024-01-01T10:00:00.000Z"
+ }
 }
 ```
 
 ### Response fields
 
 <ResponseField name="status" type="integer">
-  `1` for success, `0` for failure.
+ `1` for success, `0` for failure.
 </ResponseField>
 
 <ResponseField name="data.transactionId" type="string">
-  Plum's unique identifier for this points transfer transaction.
+ Plum's unique identifier for this points transfer transaction.
 </ResponseField>
 
 <ResponseField name="data.referenceId" type="string">
-  The reference ID you provided, echoed back for confirmation.
+ The reference ID you provided, echoed back for confirmation.
 </ResponseField>
 
 <ResponseField name="data.pointsSent" type="integer">
-  Number of points successfully transferred to the recipient.
+ Number of points successfully transferred to the recipient.
 </ResponseField>
 
 <ResponseField name="data.remainingBalance" type="integer">
-  Your company account's remaining Plum Points balance after this transfer.
+ Your company account's remaining Plum Points balance after this transfer.
 </ResponseField>
 
 <ResponseField name="data.timestamp" type="string">
-  ISO 8601 timestamp of when the transfer was completed.
+ ISO 8601 timestamp of when the transfer was completed.
 </ResponseField>

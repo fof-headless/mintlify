@@ -8,25 +8,25 @@ Run the following cURL command, replacing:
 
 ```json
 curl --request POST \
-     --url https://stagingstores.xoxoday.com/chef/v1/oauth/api \
-     --header 'Authorization: Bearer <your-access-token>' \
-     --header 'content-type: application/json' \
-     --data '{
-    "query": "storesAdmin.mutation.sendBalance",
-    "tag": "storeAdmin",
-    "variables": {
-        "recipients_data": {
-            "sender_email": "youremail@example.com",
-            "recipients": [
-                {
-                    "to_name": "name1",
-                    "to_email": "email1@xyz.com",
-                    "amount": "500",
-                    "citation": "Congratulations"
-                }
-            ]
-        }
-    }
+ --url https://stagingstores.xoxoday.com/chef/v1/oauth/api \
+ --header 'Authorization: Bearer <your-access-token>' \
+ --header 'content-type: application/json' \
+ --data '{
+ "query": "storesAdmin.mutation.sendBalance",
+ "tag": "storeAdmin",
+ "variables": {
+ "recipients_data": {
+ "sender_email": "youremail@example.com",
+ "recipients": [
+ {
+ "to_name": "name1",
+ "to_email": "email1@xyz.com",
+ "amount": "500",
+ "citation": "Congratulations"
+ }
+ ]
+ }
+ }
 }'
 ```
 
@@ -34,12 +34,12 @@ curl --request POST \
 
 ```json
 {
-  "data": {
-    "sendBalance": {
-      "error": false,
-      "message": "points sent"
-    }
-  }
+ "data": {
+ "sendBalance": {
+ "error": false,
+ "message": "points sent"
+ }
+ }
 }
 ```
 

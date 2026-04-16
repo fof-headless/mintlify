@@ -16,20 +16,20 @@ curl --location 'https://stagingstores.xoxoday.com/chef/v1/oauth/api' \
 --header 'Authorization: Bearer <your-access-token>' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-  "query": "plumProAPI.mutation.placeOrder",
-  "tag": "plumProAPI",
-  "variables": { 
-    "data": {
-      "productId": "55395",
-      "quantity": "1",
-      "denomination": "50",
-      "poNumber": "",
-      "email": "youremail@example.com",
-      "contact": " ",
-      "tag": "",
-      "notifyReceiverEmail": 1
-    }
-  }
+ "query": "plumProAPI.mutation.placeOrder",
+ "tag": "plumProAPI",
+ "variables": { 
+ "data": {
+ "productId": "55395",
+ "quantity": "1",
+ "denomination": "50",
+ "poNumber": "",
+ "email": "youremail@example.com",
+ "contact": " ",
+ "tag": "",
+ "notifyReceiverEmail": 1
+ }
+ }
 }'
 ```
 
@@ -39,55 +39,55 @@ If your request is successful, you’ll receive a JSON response like the one bel
 
 ```json
 {
-    "data": {
-        "placeOrder": {
-            "status": 1,
-            "data": {
-                "orderId": 6552967,
-                "orderTotal": 8.79,
-                "rawOrderTotal": 8.7917,
-                "orderDiscount": "",
-                "rawOrderDiscount": "",
-                "discountPercent": "0",
-                "currencyCode": "INR",
-                "currencyValue": 1,
-                "amountCharged": 8.79,
-                "orderStatus": "complete",
-                "deliveryStatus": "delivered",
-                "tag": "Hello",
-                "quantity": 1,
-                "vouchers": [
-                    {
-                        "productId": 55395,
-                        "orderId": 6552967,
-                        "voucherCode": "https://stagingstores.plum.gift/3YEyDBWOeuYnyzpD",
-                        "pin": "",
-                        "validity": "2026-08-19",
-                        "amount": 50,
-                        "currency": "CRC",
-                        "country": "IN,US",
-                        "type": "url",
-                        "currencyValue": 5.68716121
-                    }
-                ],
-                "voucherDetails": [
-                    {
-                        "orderId": 6552967,
-                        "productId": 55395,
-                        "productName": "Amazon USA - ZENDIT",
-                        "currencyCode": "USD",
-                        "productStatus": "delivered",
-                        "denomination": 50,
-                        "vendorLogo": ""
-                    }
-                ],
-                "orderMeta": {
-                    "email": "rishabh.kumar@xoxoday.com",
-                    "contact": "+91-8168147851"
-                }
-            }
-        }
-    }
+ "data": {
+ "placeOrder": {
+ "status": 1,
+ "data": {
+ "orderId": 6552967,
+ "orderTotal": 8.79,
+ "rawOrderTotal": 8.7917,
+ "orderDiscount": "",
+ "rawOrderDiscount": "",
+ "discountPercent": "0",
+ "currencyCode": "INR",
+ "currencyValue": 1,
+ "amountCharged": 8.79,
+ "orderStatus": "complete",
+ "deliveryStatus": "delivered",
+ "tag": "Hello",
+ "quantity": 1,
+ "vouchers": [
+ {
+ "productId": 55395,
+ "orderId": 6552967,
+ "voucherCode": "https://stagingstores.plum.gift/3YEyDBWOeuYnyzpD",
+ "pin": "",
+ "validity": "2026-08-19",
+ "amount": 50,
+ "currency": "CRC",
+ "country": "IN,US",
+ "type": "url",
+ "currencyValue": 5.68716121
+ }
+ ],
+ "voucherDetails": [
+ {
+ "orderId": 6552967,
+ "productId": 55395,
+ "productName": "Amazon USA - ZENDIT",
+ "currencyCode": "USD",
+ "productStatus": "delivered",
+ "denomination": 50,
+ "vendorLogo": ""
+ }
+ ],
+ "orderMeta": {
+ "email": "rishabh.kumar@xoxoday.com",
+ "contact": "+91-8168147851"
+ }
+ }
+ }
+ }
 }
 ```
 
@@ -97,17 +97,17 @@ You’ve just received a reward sent via the Xoxoday API. Congratulations — yo
 
 ```block:image
 {
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/768a0dc7d99c6e34749cb85e76435d09456251c5030b8508e2dc34b0b66807a7-image.png",
-        null,
-        ""
-      ],
-      "align": "center",
-      "sizing": "60% "
-    }
-  ]
+ "images": [
+ {
+ "image": [
+ "https://files.readme.io/768a0dc7d99c6e34749cb85e76435d09456251c5030b8508e2dc34b0b66807a7-image.png",
+ null,
+ ""
+ ],
+ "align": "center",
+ "sizing": "60% "
+ }
+ ]
 }
 ```
 ```

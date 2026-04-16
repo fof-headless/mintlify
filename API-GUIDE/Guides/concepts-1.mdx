@@ -12,7 +12,7 @@ The Xoxoday staging environment is a free, fully-featured space for application 
 - Develop and test your application against staging first.
 - Switch to production only when you’re ready to go live.
 
-📘 Products & Denominations  
+ Products & Denominations 
 The staging environment supports a limited set of products and denominations. Click [here](https://stagingstores.xoxoday.com/marketplace/rewards-api-catalogue) for the full list available in staging.
 
 ## Catalog
@@ -35,13 +35,13 @@ All timings are in GMT+5:30 (India Time Zone).
 Our product catalog includes two types of products based on delivery behavior:
 
 1. **Real-Time Products**
-   1. Definition: Orders are processed and fulfilled instantly.
-   2. Response Time: You’ll receive a success or failure response within 120 seconds.
-   3. Use Case: Perfect for instant gratification and time-sensitive rewards.
+ 1. Definition: Orders are processed and fulfilled instantly.
+ 2. Response Time: You’ll receive a success or failure response within 120 seconds.
+ 3. Use Case: Perfect for instant gratification and time-sensitive rewards.
 2. **Delayed Gift Products**
-   1. Definition: Orders are placed into a pending state and fulfilled later.
-   2. Fulfilment Time: Delivered within the estimated time provided in the API response (typically 3–10 working days).
-   3. Use Case: Works well when a short delivery delay is acceptable.
+ 1. Definition: Orders are placed into a pending state and fulfilled later.
+ 2. Fulfilment Time: Delivered within the estimated time provided in the API response (typically 3–10 working days).
+ 3. Use Case: Works well when a short delivery delay is acceptable.
 
 ## PO Number (Purchase Order Number)
 
@@ -61,23 +61,23 @@ If your system sends the same order request twice due to a retry or timeout, the
 
 Always pass a unique PO number from your system when placing orders.
 
-> ⚠️ Note: Use the deliveryType field in the GetVouchers API response to determine if a product is realtime or delayed.
+> Note: Use the deliveryType field in the GetVouchers API response to determine if a product is realtime or delayed.
 
 ## Recommended Practices
 
 Follow these guidelines to ensure smooth API consumption and integration:
 
-1. **Catalog Refresh**  
-   Sync your catalog four times daily (12:00 AM, 06:00 AM, 12:00 PM, 06:00 PM) to always have the latest products and data.
+1. **Catalog Refresh** 
+ Sync your catalog four times daily (12:00 AM, 06:00 AM, 12:00 PM, 06:00 PM) to always have the latest products and data.
 
-2. **Use of PO Number**  
-   Implement the PO number field to avoid placing duplicate orders.
+2. **Use of PO Number** 
+ Implement the PO number field to avoid placing duplicate orders.
 
-3. **API Timeout Handling**  
-   Allow up to 120 seconds for API responses, especially for real-time gift cards, due to possible vendor system delays.
+3. **API Timeout Handling** 
+ Allow up to 120 seconds for API responses, especially for real-time gift cards, due to possible vendor system delays.
 
-4. **Error Code Handling**  
-   Leverage the wide range of error codes provided in API responses to improve error handling and provide clear user feedback.
+4. **Error Code Handling** 
+ Leverage the wide range of error codes provided in API responses to improve error handling and provide clear user feedback.
 
 ## Authentication Overview
 

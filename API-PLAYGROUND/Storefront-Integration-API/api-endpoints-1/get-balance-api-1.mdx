@@ -2,7 +2,7 @@
 title: "Get Balance API"
 description: "After a successful SSO redirection, Xoxoday will call the client’s Point Balance API to fetch the end user’s available points."
 ---
-## ⚠️ Important:
+## Important:
 
 1. This API must be implemented and hosted by the client.
 2. Xoxoday will consume this API to get the balance whenever required.
@@ -26,30 +26,30 @@ description: "After a successful SSO redirection, Xoxoday will call the client�
 
 ### Sample Request Schema
 
-| Parameter    | Type   | Description                                                                                       |
+| Parameter | Type | Description |
 | ------------ | ------ | ------------------------------------------------------------------------------------------------- |
-| `unique_id`  | String | Unique identifier of a user (sent by Xoxoday in the SSO redirection request).                     |
+| `unique_id` | String | Unique identifier of a user (sent by Xoxoday in the SSO redirection request). |
 | `auth_token` | String | Authorization value provided by the client during SSO redirection. Used by Xoxoday for API calls. |
 
 ### Sample Response
 
 ```json
 {
-  "status": 1,
-  "data": {
-    "unique_id": "DB123",
-    "points": "400"
-  }
+ "status": 1,
+ "data": {
+ "unique_id": "DB123",
+ "points": "400"
+ }
 }
 ```
 
 ### Sample Response Schema
 
-| Parameters | Description                 |
+| Parameters | Description |
 | ---------- | --------------------------- |
-| status     | 1 = success / 0 = failure   |
-| unique_id  | Unique identifier of a user |
-| points     | Current points of a user    |
+| status | 1 = success / 0 = failure |
+| unique_id | Unique identifier of a user |
+| points | Current points of a user |
 
 ## Implementation Notes
 

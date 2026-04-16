@@ -1,7 +1,7 @@
 ---
 title: "Storefront Integrations"
 ---
-With Xoxoday's Strorefront Integration, you can simply allow your users to be re-directed into Xoxoday's storefront/ marketplace.  Here you can simply provide SSO (Single Sign On) or SAML based authentication for your users to seamlessly login into Xoxoday's hosted Storefront.  
+With Xoxoday's Strorefront Integration, you can simply allow your users to be re-directed into Xoxoday's storefront/ marketplace. Here you can simply provide SSO (Single Sign On) or SAML based authentication for your users to seamlessly login into Xoxoday's hosted Storefront. 
 
 Below are the advantages the **Storefront integration** has to offer that you may want to consider:
 
@@ -15,9 +15,9 @@ Once users land in the storefront, our system will consume your end-points to `G
 These APIs are built and exposed by Xoxoday for the client to use:
 
 1. SSO Redirection API
-   1. Enables end users to be redirected and authenticated via SAML 2.0.
-   2. Issues an SSO Token upon successful authentication.
-   3. Handles account creation if the user doesn’t exist in Xoxoday.
+ 1. Enables end users to be redirected and authenticated via SAML 2.0.
+ 2. Issues an SSO Token upon successful authentication.
+ 3. Handles account creation if the user doesn’t exist in Xoxoday.
 
 # APIs Required from Clients
 
@@ -29,7 +29,7 @@ This API is used to fetch a user’s accrued points that are available for redem
 
 ## Update Redemption API
 
-This API is used to update the points spent by the user when placing an order on Xoxoday’s Storefront.  
+This API is used to update the points spent by the user when placing an order on Xoxoday’s Storefront. 
 It ensures that your system reflects the deduction in the user’s points balance.
 
 Note: Xoxoday’s request will include:
@@ -42,11 +42,11 @@ Note: Xoxoday’s request will include:
 
 This API is used to validate user details (including points balance and user identity) during checkout, adding an additional layer of security.
 
-> 📘 If the user’s points balance is included in the Get Profile API response, Xoxoday can use this endpoint directly instead of the Get Balance API.
+> If the user’s points balance is included in the Get Profile API response, Xoxoday can use this endpoint directly instead of the Get Balance API.
 
 ## Refund API
 
-This API is used to credit back the user’s points in cases where Xoxoday is unable to fulfill an order.  
+This API is used to credit back the user’s points in cases where Xoxoday is unable to fulfill an order. 
 Refunds are always issued against the original Xoxoday Order ID, and the refund amount cannot exceed the order value.
 
 ***
