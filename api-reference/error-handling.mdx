@@ -25,9 +25,9 @@ All error responses return a JSON body with the following structure:
 
 ```json
 {
- "status": 0,
- "message": "A human-readable description of the error",
- "code": "PLE10024"
+  "status": 0,
+  "message": "A human-readable description of the error",
+  "code": "PLE10024"
 }
 ```
 
@@ -44,19 +44,19 @@ The `status` field is `0` for errors and `1` for success. The `code` field conta
 If you receive a `5xx` response from `POST /place-order`, do **not** assume the order failed. Follow this process before retrying:
 
 <Steps>
- <Step title="Query the order by poNumber">
- Call `GET /get-order-details` with the `poNumber` you sent in the original request.
- </Step>
- <Step title="Check whether an order exists">
- If the response contains an order record, the order was created successfully despite the error. Use the returned `orderID` for tracking.
- </Step>
- <Step title="Retry only if no order exists">
- If no order is found for your `poNumber`, it is safe to retry the `POST /place-order` request using the same `poNumber`.
- </Step>
+  <Step title="Query the order by poNumber">
+    Call `GET /get-order-details` with the `poNumber` you sent in the original request.
+  </Step>
+  <Step title="Check whether an order exists">
+    If the response contains an order record, the order was created successfully despite the error. Use the returned `orderID` for tracking.
+  </Step>
+  <Step title="Retry only if no order exists">
+    If no order is found for your `poNumber`, it is safe to retry the `POST /place-order` request using the same `poNumber`.
+  </Step>
 </Steps>
 
 <Warning>
- Never issue a retry with a new `poNumber` before checking `GET /get-order-details`. Doing so can result in duplicate orders.
+  Never issue a retry with a new `poNumber` before checking `GET /get-order-details`. Doing so can result in duplicate orders.
 </Warning>
 
 ## Handling 401 Unauthorized
@@ -68,7 +68,7 @@ A `401` response means your access token has expired or is invalid. Tokens are v
 3. Update the `Authorization` header in your requests with the new access token.
 
 <Tip>
- Proactively refresh your access token before it expires by tracking the `access_token_expiry` value returned when you first generate a token.
+  Proactively refresh your access token before it expires by tracking the `access_token_expiry` value returned when you first generate a token.
 </Tip>
 
 ## Handling 429 Too Many Requests
