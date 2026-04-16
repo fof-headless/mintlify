@@ -5,7 +5,7 @@ excerpt: "This API endpoint allows you to fetch points for each user (which can 
 hidden: false
 createdAt: "Thu Mar 14 2024 10:43:01 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 05:56:56 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-points-spec.yaml POST /fetchPoints"
+openapi: "specs/reward-points-api.yaml POST /fetchPoints"
 ---
 ## Fetch Points API Schema
 

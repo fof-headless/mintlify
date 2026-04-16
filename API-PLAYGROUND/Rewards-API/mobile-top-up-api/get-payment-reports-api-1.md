@@ -4,7 +4,7 @@ slug: "get-payment-reports-api-1"
 excerpt: "This API provides the payment history"
 hidden: false
 createdAt: "Mon Aug 25 2025 04:54:54 GMT+0000 (Coordinated Universal Time)"
-updatedAt: "Mon Aug 25 2025 04:55:31 GMT+0000 (Coordinated Universal Time)"openapi: "API-PLAYGROUND/Rewards-API/mobile-top-up-api/spec.yaml POST /paymentHistory"
+updatedAt: "Mon Aug 25 2025 04:55:31 GMT+0000 (Coordinated Universal Time)"openapi: "specs/rewards-mobile-top-up.yaml POST /paymentHistory"
 ---
 ## Get Payment Report API Schema
 

@@ -5,7 +5,7 @@ excerpt: "Allows you to fetch details of orders historically within a specified 
 hidden: false
 createdAt: "Mon Apr 14 2025 07:21:27 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 22:34:03 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/charity/spec.yaml POST /getOrderHistory"
+openapi: "specs/rewards-charity.yaml POST /getOrderHistory"
 ---
 ## Request Schema
 

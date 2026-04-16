@@ -5,7 +5,7 @@ excerpt: "With Fetch Order Details API, you can fetch the order details of a spe
 hidden: false
 createdAt: "Fri Apr 11 2025 05:44:41 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 22:21:52 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/lounge/spec.yaml POST /getOrderDetails" 
+openapi: "specs/rewards-lounge.yaml POST /getOrderDetails" 
 ---
 ## Request Schema
 

@@ -5,7 +5,7 @@ excerpt: "Returns the mobile operator details for a given mobile number to enabl
 hidden: false
 createdAt: "Thu Jan 22 2026 06:13:53 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Thu Feb 19 2026 11:58:31 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/mobile-top-up-api/spec.yaml POST /getMobileOperator"
+openapi: "specs/rewards-mobile-top-up.yaml POST /getMobileOperator"
 ---
 ## Request Schema
 

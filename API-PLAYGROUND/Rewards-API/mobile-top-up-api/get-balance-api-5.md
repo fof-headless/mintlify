@@ -5,7 +5,7 @@ excerpt: "Balance API allows you to fetch the available balance in your Admin wa
 hidden: false
 createdAt: "Thu Aug 21 2025 13:29:35 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:39:00 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/mobile-top-up-api/spec.yaml POST /getBalance"
+openapi: "specs/rewards-mobile-top-up.yaml POST /getBalance"
 
 ---
 ## Response Schema

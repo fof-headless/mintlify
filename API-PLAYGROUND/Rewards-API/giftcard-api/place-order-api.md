@@ -5,7 +5,7 @@ excerpt: "The PlaceOrderAPI enables the client to place an order for vouchers av
 hidden: false
 createdAt: "Thu Apr 06 2023 05:44:47 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:44:30 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/giftcard-api/spec.yaml POST /placeOrder"
+openapi: "specs/rewards-giftcard.yaml POST /placeOrder"
 ---
 > For orders placed with realtime products, the maximum response time is 120 seconds
 >

@@ -5,7 +5,7 @@ excerpt: "The Single Sign-On (SSO) API allows seamless authentication of users i
 hidden: false
 createdAt: "Fri Apr 07 2023 07:44:17 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Fri Mar 13 2026 08:19:31 GMT+0000 (Coordinated Universal Time)"
-openapi: "storefront-spec.yaml POST /sso/stores/company"
+openapi: "specs/storefront-api.yaml POST /sso/stores/company"
 ---
 ## Key Pointers
 

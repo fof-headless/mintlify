@@ -5,7 +5,7 @@ excerpt: "GetMerchandise API enables the user to retrieve a list of merchandise 
 hidden: false
 createdAt: "Thu May 15 2025 07:02:35 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:29:59 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/merchandise/spec.yaml POST /getMerchandise"
+openapi: "specs/rewards-merchandise.yaml POST /getMerchandise"
 ---
 ## Request Schema
 

@@ -5,7 +5,7 @@ excerpt: "The Get Campaign Details API can be used to fetch the products include
 hidden: false
 createdAt: "Fri Apr 07 2023 06:38:45 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 06:00:11 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-link-spec.yaml POST /campaignDetails"
+openapi: "specs/reward-link-api.yaml POST /campaignDetails"
 ---
 ## Get Campaign Details Schema
 

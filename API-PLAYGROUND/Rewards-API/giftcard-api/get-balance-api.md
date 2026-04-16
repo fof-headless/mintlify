@@ -5,7 +5,7 @@ excerpt: "Balance API allows you to fetch the available balance in your Admin wa
 hidden: false
 createdAt: "Wed May 29 2024 10:57:15 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:37:59 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/giftcard-api/spec.yaml POST /getBalance"
+openapi: "specs/rewards-giftcard.yaml POST /getBalance"
 ---
 > Note  
 > Rather than fetching the balance before every order, you can use the Low Balance Notification option in the Admin Dashboard to receive alerts when the balance reaches the set threshold. [Click here to know more.](https://app.supademo.com/demo/cm9i4wxn923rmljv5hap9e5ic)

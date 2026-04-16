@@ -5,7 +5,7 @@ excerpt: "With Fetch Order Details API, you can fetch the order details of a spe
 hidden: false
 createdAt: "Wed Nov 12 2025 12:48:17 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Wed Feb 04 2026 19:41:00 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/airmiles-api/spec.yaml POST /getOrderDetails" 
+openapi: "specs/rewards-airmiles.yaml POST /getOrderDetails" 
 ---
 ## Request Schema
 

@@ -5,7 +5,7 @@ excerpt: "This API provides the payment history"
 hidden: false
 createdAt: "Wed Nov 12 2025 12:48:28 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Wed Feb 04 2026 19:41:18 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/airmiles-api/spec.yaml POST /paymentHistory"
+openapi: "specs/rewards-airmiles.yaml POST /paymentHistory"
 ---
 ## Get Payment Report API Schema
 

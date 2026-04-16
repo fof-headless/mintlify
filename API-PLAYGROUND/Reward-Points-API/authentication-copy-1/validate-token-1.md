@@ -5,7 +5,7 @@ excerpt: "One you've generated the access token, this article explains how you c
 hidden: false
 createdAt: "Mon Aug 25 2025 08:42:02 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 06:08:55 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-points-spec.yaml GET /token"
+openapi: "specs/reward-points-api.yaml GET /token"
 ---
 At any point, if you want to validate if the `access_token` is valid or not, then you can call the endpoint as outlined on this page.  The client application will pass the bearer token in the header.  The response to the request will be as outlined on the right-hand side panel.
 

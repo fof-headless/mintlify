@@ -5,7 +5,7 @@ excerpt: "With Place Order API, you can place orders for plans available in the 
 hidden: false
 createdAt: "Mon Jun 23 2025 09:20:40 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Thu Jan 22 2026 05:43:09 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/mobile-top-up-api/spec.yaml POST /placeOrder"
+openapi: "specs/rewards-mobile-top-up.yaml POST /placeOrder"
 ---
 > A unique reference ID needs to be sent for every unique order in the "poNumber" parameter
 >

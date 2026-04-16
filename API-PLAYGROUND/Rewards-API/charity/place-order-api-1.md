@@ -5,7 +5,7 @@ excerpt: "With Place Order API, you can place orders of Charity available in the
 hidden: false
 createdAt: "Mon Apr 14 2025 06:40:35 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:58:08 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/charity/spec.yaml POST /placeOrder"
+openapi: "specs/rewards-charity.yaml POST /placeOrder"
 ---
 > A unique reference ID needs to be sent for every unique order in the "poNumber" parameter
 >

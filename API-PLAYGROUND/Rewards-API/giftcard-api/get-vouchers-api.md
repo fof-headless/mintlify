@@ -5,7 +5,7 @@ excerpt: "GetVouchers API enables the user to get a list of vouchers with desire
 hidden: false
 createdAt: "Tue Apr 04 2023 12:48:15 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:18:58 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/giftcard-api/spec.yaml POST /getVouchers"
+openapi: "specs/rewards-giftcard.yaml POST /getVouchers"
 ---
 ## Get Voucher API Schema
 

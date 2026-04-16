@@ -5,7 +5,7 @@ excerpt: "With Place Order API, you can place orders of Airmiles available in th
 hidden: false
 createdAt: "Wed Nov 12 2025 12:48:13 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Wed Feb 04 2026 19:38:55 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/airmiles-api/spec.yaml POST /placeOrder"
+openapi: "specs/rewards-airmiles.yaml POST /placeOrder"
 ---
 > A unique reference ID needs to be sent for every unique order in the "poNumber" parameter
 >

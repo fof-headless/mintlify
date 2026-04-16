@@ -5,7 +5,7 @@ excerpt: "The PlaceOrderAPI enables the client to place an order for Merchandise
 hidden: false
 createdAt: "Thu May 15 2025 07:32:15 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 22:00:48 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/merchandise/spec.yaml POST /placeOrder"
+openapi: "specs/rewards-merchandise.yaml POST /placeOrder"
 ---
 > A unique reference ID needs to be sent for every unique order in the "poNumber" parameter
 >

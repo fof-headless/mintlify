@@ -5,7 +5,7 @@ excerpt: ""
 hidden: false
 createdAt: "Sun Apr 13 2025 20:08:24 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:29:26 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/charity/spec.yaml POST /getCharity"
+openapi: "specs/rewards-charity.yaml POST /getCharity"
 ---
 ## Request Schema
 

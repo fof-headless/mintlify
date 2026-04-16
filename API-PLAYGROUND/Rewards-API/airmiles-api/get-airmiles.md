@@ -5,7 +5,7 @@ excerpt: "With the Airmiles Catalog API, you can retrieve a curated list of avai
 hidden: false
 createdAt: "Wed Nov 12 2025 12:48:06 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Wed Feb 04 2026 19:37:44 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/airmiles-api/spec.yaml POST /getAirmilesCatalog"
+openapi: "specs/rewards-airmiles.yaml POST /getAirmilesCatalog"
 ---
 # Get Airmiles Catalog
 

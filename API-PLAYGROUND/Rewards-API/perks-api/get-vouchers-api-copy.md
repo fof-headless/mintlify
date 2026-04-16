@@ -5,7 +5,7 @@ excerpt: "Fetch Offers API enables the user to get a list of Offers with desired
 hidden: false
 createdAt: "Tue Dec 24 2024 07:44:13 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Tue Dec 23 2025 13:51:37 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/perks-api/spec.yaml POST /fetchOffers"
+openapi: "specs/rewards-perks.yaml POST /fetchOffers"
 ---
 ## List of available filters
 

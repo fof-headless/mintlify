@@ -5,7 +5,7 @@ excerpt: "Filters API allows you to identify filters that are available which ca
 hidden: false
 createdAt: "Tue Aug 19 2025 19:09:48 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 20:59:13 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/lounge/spec.yaml POST /getFilters"   
+openapi: "specs/rewards-lounge.yaml POST /getFilters"   
 ---
 ## Note:
 

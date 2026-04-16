@@ -5,7 +5,7 @@ excerpt: "With the help of this endpoint you can fetch the order details of a sp
 hidden: false
 createdAt: "Thu Apr 06 2023 13:12:59 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 22:21:25 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/giftcard-api/spec.yaml POST /getOrderDetails"
+openapi: "specs/rewards-giftcard.yaml POST /getOrderDetails"
 ---
 ## Request Schema
 

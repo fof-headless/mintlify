@@ -5,7 +5,7 @@ excerpt: "This API provides the payment history"
 hidden: false
 createdAt: "Thu May 30 2024 06:48:47 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Tue Aug 26 2025 09:20:39 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/giftcard-api/spec.yaml POST /paymentHistory"
+openapi: "specs/rewards-giftcard.yaml POST /paymentHistory"
 ---
 ## Get Payment Report API Schema
 

@@ -5,7 +5,7 @@ excerpt: "Get the access token using the refresh token.  Get familiar with the A
 hidden: false
 createdAt: "Mon Aug 25 2025 09:11:06 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 06:06:20 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-link-spec.yaml POST /token/user"
+openapi: "specs/reward-link-api.yaml POST /token/user"
 ---
 > 📘 Learn how to manage your access and refresh tokens [here](https://developers.xoxoday.com/v1.2/docs/refresh-token-access-token).
 

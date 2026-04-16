@@ -5,7 +5,7 @@ excerpt: "Fetch Order History API, allows you to fetch all the orders placed for
 hidden: false
 createdAt: "Fri Apr 11 2025 06:14:51 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 22:32:59 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/lounge/spec.yaml POST /getOrderHistory" 
+openapi: "specs/rewards-lounge.yaml POST /getOrderHistory" 
 ---
 ## Request Schema
 

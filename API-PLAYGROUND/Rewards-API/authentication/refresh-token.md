@@ -10,7 +10,7 @@ metadata:
   robots: "index"
 createdAt: "Tue Apr 04 2023 10:47:13 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 20:54:51 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/authentication/spec.yaml POST /token/user"
+openapi: "specs/rewards-auth.yaml POST /token/user"
 ---
 ## Request Schema
 

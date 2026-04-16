@@ -5,7 +5,7 @@ excerpt: "With the Get Mobile Top Up Catalog API, you can retrieve a curated lis
 hidden: true
 createdAt: "Tue Jan 13 2026 11:13:34 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Tue Jan 13 2026 11:13:35 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/mobile-top-up-api/spec.yaml POST /getMobileTopUpCatalog"
+openapi: "specs/rewards-mobile-top-up.yaml POST /getMobileTopUpCatalog"
 ---
 ## Filter Reference Table
 

@@ -5,7 +5,7 @@ excerpt: "The Generate Link API allows you to generate links in bulk for reward 
 hidden: false
 createdAt: "Fri Apr 07 2023 06:46:06 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 06:01:15 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-link-spec.yaml POST /generateLink"
+openapi: "specs/reward-link-api.yaml POST /generateLink"
 mode: "default"
 ---
 

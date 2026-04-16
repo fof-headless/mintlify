@@ -5,7 +5,7 @@ excerpt: "Get the access token using the refresh token. Get familiar with the AP
 hidden: false
 createdAt: "Mon Aug 25 2025 09:23:26 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 06:04:50 GMT+0000 (Coordinated Universal Time)"
-openapi: "storefront-spec.yaml POST /token/company"
+openapi: "specs/storefront-api.yaml POST /token/company"
 ---
 > 📘 Learn how to manage your access and refresh tokens [here](https://developers.xoxoday.com/v1.2/docs/refresh-token-access-token-copy).
 

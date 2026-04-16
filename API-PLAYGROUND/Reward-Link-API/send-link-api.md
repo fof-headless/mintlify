@@ -5,7 +5,7 @@ excerpt: "The Send Link API generates a unique reward link for an email address 
 hidden: false
 createdAt: "Fri Apr 07 2023 06:54:05 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 06:02:05 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-link-spec.yaml POST /sendLinks"    
+openapi: "specs/reward-link-api.yaml POST /sendLinks"    
 ---
 ## Send Link API
 

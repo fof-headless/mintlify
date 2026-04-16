@@ -290,7 +290,7 @@
       {
         "tab": "API Playground",
         "openapi": [
-          "reward-link-spec.yaml"
+          "specs/reward-link-api.yaml"
         ],
         "groups": [
           {

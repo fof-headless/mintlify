@@ -5,7 +5,7 @@ excerpt: ""
 hidden: false
 createdAt: "Thu Mar 14 2024 10:36:17 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Mar 23 2026 05:06:36 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-points-spec.yaml POST /token/create/user"
+openapi: "specs/reward-points-api.yaml POST /token/create/user"
 ---
 ## Creating user tokens API schema
 

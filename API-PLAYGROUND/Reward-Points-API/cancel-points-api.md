@@ -5,7 +5,7 @@ excerpt: "This API allows you to cancel previously issued points for one or more
 hidden: false
 createdAt: "Thu Jan 08 2026 10:52:45 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Thu Jan 22 2026 09:08:00 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-points-spec.yaml POST /cancelPoints"
+openapi: "specs/reward-points-api.yaml POST /cancelPoints"
 ---
 ## Request Schema
 

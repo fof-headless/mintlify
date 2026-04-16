@@ -5,7 +5,7 @@ excerpt: "This document explains the API endpoint for Send Points"
 hidden: false
 createdAt: "Thu Mar 14 2024 14:15:20 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Thu Jan 08 2026 10:46:43 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-points-spec.yaml POST /sendPoints"
+openapi: "specs/reward-points-api.yaml POST /sendPoints"
 ---
 ## Send Points API Schema
 

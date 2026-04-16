@@ -5,7 +5,7 @@ excerpt: "The Get Campaigns API is useful to get the list of all the campaigns c
 hidden: false
 createdAt: "Fri Apr 07 2023 06:13:37 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 05:59:18 GMT+0000 (Coordinated Universal Time)"
-openapi: "reward-link-spec.yaml POST /campaignList"  
+openapi: "specs/reward-link-api.yaml POST /campaignList"  
 ---
 ## Get Campaigns API Schema
 

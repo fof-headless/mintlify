@@ -5,7 +5,7 @@ excerpt: "One you've generated the access token, this article explains how you c
 hidden: false
 createdAt: "Tue Apr 04 2023 11:50:58 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Mon Nov 24 2025 06:07:32 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/authentication/spec.yaml GET /token"
+openapi: "specs/rewards-auth.yaml GET /token"
 ---
 ## Response Schema
 

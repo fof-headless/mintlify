@@ -5,7 +5,7 @@ excerpt: "With the Fetch Lounge Catalog API, you can retrieve a curated list of 
 hidden: false
 createdAt: "Thu Apr 10 2025 05:57:23 GMT+0000 (Coordinated Universal Time)"
 updatedAt: "Sat Nov 22 2025 21:22:51 GMT+0000 (Coordinated Universal Time)"
-openapi: "API-PLAYGROUND/Rewards-API/lounge/spec.yaml POST /getLoungesCatalog"
+openapi: "specs/rewards-lounge.yaml POST /getLoungesCatalog"
 ---
 ## Get Voucher API Schema
 
