@@ -1,9 +1,6 @@
 ---
 title: "Settings - Overview"
-id: 13051925
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051925-settings-overview
-collection: Offers Management/Settings
+slug: "offers-management/settings/settings-overview"
 ---
 
 # Settings - Overview

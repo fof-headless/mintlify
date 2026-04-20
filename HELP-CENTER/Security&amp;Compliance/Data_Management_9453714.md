@@ -1,9 +1,6 @@
 ---
 title: "Data Management"
-id: 9453714
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9453714-data-management
-collection: Security&amp;Compliance
+slug: "securityampcompliance/data-management"
 ---
 
 # Data Management

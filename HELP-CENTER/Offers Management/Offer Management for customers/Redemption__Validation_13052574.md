@@ -1,9 +1,6 @@
 ---
 title: "Redemption & Validation"
-id: 13052574
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052574-redemption-validation
-collection: Offers Management/Offer Management for customers
+slug: "offers-management/offer-management-for-customers/redemption-validation"
 ---
 
 # Redemption & Validation

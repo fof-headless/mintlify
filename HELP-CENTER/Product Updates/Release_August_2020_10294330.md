@@ -1,9 +1,6 @@
 ---
 title: "Release August 2020"
-id: 10294330
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294330-release-august-2020
-collection: Product Updates
+slug: "product-updates/release-august-2020"
 ---
 
 # Release August 2020

@@ -1,9 +1,6 @@
 ---
 title: "Plum Product Roadmap - 2026"
-id: 11512901
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11512901-plum-product-roadmap-2026
-collection: Product Roadmap - 2026
+slug: "product-roadmap/plum-product-roadmap-2026"
 ---
 
 # Plum Product Roadmap - 2026

@@ -1,9 +1,6 @@
 ---
 title: "Empower Employee Wellbeing with TruWorth Wellness"
-id: 13222277
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13222277-empower-employee-wellbeing-with-truworth-wellness
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/empower-employee-wellbeing-with-truworth-wellness"
 ---
 
 # Empower Employee Wellbeing with TruWorth Wellness

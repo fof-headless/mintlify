@@ -1,9 +1,6 @@
 ---
 title: "Unlock Employee Wellness with Fitpass"
-id: 12700865
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12700865-unlock-employee-wellness-with-fitpass
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/unlock-employee-wellness-with-fitpass"
 ---
 
 # Unlock Employee Wellness with Fitpass

@@ -1,9 +1,6 @@
 ---
 title: "Reports Overview"
-id: 13051870
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051870-reports-overview
-collection: Offers Management/Reports
+slug: "offers-management/reports/reports-overview"
 ---
 
 # Reports Overview

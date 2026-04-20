@@ -1,9 +1,6 @@
 ---
 title: "Salesforce Loyalty Cloud"
-id: 10660578
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10660578-salesforce-loyalty-cloud
-collection: Integrations/Salesforce Loyalty Cloud
+slug: "integrations/salesforce-loyalty-cloud/salesforce-loyalty-cloud"
 ---
 
 # Salesforce Loyalty Cloud

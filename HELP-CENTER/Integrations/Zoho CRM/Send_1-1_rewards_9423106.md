@@ -1,9 +1,6 @@
 ---
 title: "Send 1-1 rewards"
-id: 9423106
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9423106-send-1-1-rewards
-collection: Integrations/Zoho CRM
+slug: "integrations/zoho-crm/send-1-1-rewards"
 ---
 
 # Send 1-1 rewards

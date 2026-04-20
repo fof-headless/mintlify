@@ -1,9 +1,6 @@
 ---
 title: "Release February 2024"
-id: 10299726
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10299726-release-february-2024
-collection: Product Updates
+slug: "product-updates/release-february-2024"
 ---
 
 # Release February 2024

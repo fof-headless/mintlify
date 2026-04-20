@@ -1,9 +1,6 @@
 ---
 title: "Reporting FAQs"
-id: 12423821
-state: draft
-url: None
-collection: Account Administration/Reporting
+slug: "account-admin/reporting/reporting-faqs"
 ---
 
 # Reporting FAQs

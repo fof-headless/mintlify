@@ -1,9 +1,6 @@
 ---
 title: "Release September 2022"
-id: 11476835
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476835-release-september-2022
-collection: Product Updates
+slug: "product-updates/release-september-2022"
 ---
 
 # Release September 2022

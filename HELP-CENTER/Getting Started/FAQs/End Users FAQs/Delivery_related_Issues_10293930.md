@@ -1,9 +1,6 @@
 ---
 title: "Delivery related Issues"
-id: 10293930
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293930-delivery-related-issues
-collection: Getting Started/FAQs/End Users FAQs
+slug: "getting-started/faqs/end-users-faqs/delivery-related-issues"
 ---
 
 # Delivery related Issues

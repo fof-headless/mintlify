@@ -1,9 +1,6 @@
 ---
 title: "Release - September 2025"
-id: 12740997
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12740997-release-september-2025
-collection: Product Updates
+slug: "product-updates/release-september-2025"
 ---
 
 # Release - September 2025

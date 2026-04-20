@@ -1,9 +1,6 @@
 ---
 title: "Release October/November 2024"
-id: 10299702
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10299702-release-october-november-2024
-collection: Product Updates
+slug: "product-updates/release-octobernovember-2024"
 ---
 
 # Release October/November 2024

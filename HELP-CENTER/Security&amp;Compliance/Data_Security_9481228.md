@@ -1,9 +1,6 @@
 ---
 title: "Data Security"
-id: 9481228
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9481228-data-security
-collection: Security&amp;Compliance
+slug: "securityampcompliance/data-security"
 ---
 
 # Data Security

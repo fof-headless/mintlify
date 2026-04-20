@@ -1,9 +1,6 @@
 ---
 title: "Managing Approvals"
-id: 13051900
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051900-managing-approvals
-collection: Offers Management/Approvals
+slug: "offers-management/approvals/managing-approvals"
 ---
 
 # Managing Approvals

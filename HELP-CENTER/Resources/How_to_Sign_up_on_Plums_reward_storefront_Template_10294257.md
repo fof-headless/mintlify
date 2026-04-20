@@ -1,9 +1,6 @@
 ---
 title: "How to Sign up on Plum\u2019s reward storefront Template"
-id: 10294257
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294257-how-to-sign-up-on-plum-s-reward-storefront-template
-collection: Resources 
+slug: "resources/how-to-sign-up-on-plums-reward-storefront-template"
 ---
 
 # How to Sign up on Plum’s reward storefront Template

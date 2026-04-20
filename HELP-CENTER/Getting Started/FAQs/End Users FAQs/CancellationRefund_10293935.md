@@ -1,9 +1,6 @@
 ---
 title: "Cancellation/Refund"
-id: 10293935
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293935-cancellation-refund
-collection: Getting Started/FAQs/End Users FAQs
+slug: "getting-started/faqs/end-users-faqs/cancellationrefund"
 ---
 
 # Cancellation/Refund

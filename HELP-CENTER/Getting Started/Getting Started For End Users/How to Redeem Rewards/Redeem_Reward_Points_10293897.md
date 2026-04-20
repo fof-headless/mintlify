@@ -1,9 +1,6 @@
 ---
 title: "Redeem Reward Points"
-id: 10293897
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293897-redeem-reward-points
-collection: Getting Started/Getting Started For End Users/How to Redeem Rewards
+slug: "getting-started/getting-started-for-end-users/how-to-redeem-rewards/redeem-reward-points"
 ---
 
 # Redeem Reward Points

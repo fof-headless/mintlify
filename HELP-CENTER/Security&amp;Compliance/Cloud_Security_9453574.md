@@ -1,9 +1,6 @@
 ---
 title: "Cloud Security"
-id: 9453574
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9453574-cloud-security
-collection: Security&amp;Compliance
+slug: "securityampcompliance/cloud-security"
 ---
 
 # Cloud Security

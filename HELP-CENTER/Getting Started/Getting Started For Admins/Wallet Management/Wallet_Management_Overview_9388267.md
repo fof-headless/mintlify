@@ -1,9 +1,6 @@
 ---
 title: "Wallet Management: Overview"
-id: 9388267
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9388267-wallet-management-overview
-collection: Getting Started/Getting Started For Admins/Wallet Management
+slug: "getting-started/getting-started-for-admins/wallet-management/wallet-management-overview"
 ---
 
 # Wallet Management: Overview

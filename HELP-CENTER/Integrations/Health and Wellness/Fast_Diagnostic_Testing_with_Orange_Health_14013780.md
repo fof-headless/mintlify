@@ -1,9 +1,6 @@
 ---
 title: "Fast Diagnostic Testing with Orange Health"
-id: 14013780
-state: published
-url: https://help.plum.xoxoday.com/en/articles/14013780-fast-diagnostic-testing-with-orange-health
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/fast-diagnostic-testing-with-orange-health"
 ---
 
 # Fast Diagnostic Testing with Orange Health

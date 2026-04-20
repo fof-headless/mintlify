@@ -1,9 +1,6 @@
 ---
 title: "Add new user feedback\u200b \u200b"
-id: 13052018
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052018-add-new-user-feedback
-collection: Offers Management/Settings/User Feedback
+slug: "offers-management/settings/user-feedback/add-new-user-feedback"
 ---
 
 # Add new user feedback​ ​

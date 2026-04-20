@@ -1,9 +1,6 @@
 ---
 title: "Stores Module"
-id: 13052134
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052134-stores-module
-collection: Offers Management/Offer Management for Merchants
+slug: "offers-management/offer-management-for-merchants/stores-module"
 ---
 
 # Stores Module

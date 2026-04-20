@@ -1,9 +1,6 @@
 ---
 title: "Submitting Brand KYC: Amazon India and Mastercard"
-id: 9388221
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9388221-submitting-brand-kyc-amazon-india-and-mastercard
-collection: Getting Started/Getting Started For Admins/Account Verification
+slug: "getting-started/getting-started-for-admins/account-verification/submitting-brand-kyc-amazon-india-and-mastercard"
 ---
 
 # Submitting Brand KYC: Amazon India and Mastercard

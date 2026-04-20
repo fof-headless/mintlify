@@ -1,9 +1,6 @@
 ---
 title: "Complete Wellness with Fitterfly"
-id: 12951805
-state: draft
-url: None
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/complete-wellness-with-fitterfly"
 ---
 
 # Complete Wellness with Fitterfly

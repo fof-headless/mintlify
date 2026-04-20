@@ -1,9 +1,6 @@
 ---
 title: "Personalized and Trending Offers"
-id: 13052565
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052565-personalized-and-trending-offers
-collection: Offers Management/Offer Management for customers
+slug: "offers-management/offer-management-for-customers/personalized-and-trending-offers"
 ---
 
 # Personalized and Trending Offers

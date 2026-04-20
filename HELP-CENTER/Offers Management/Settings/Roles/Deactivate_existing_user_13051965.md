@@ -1,9 +1,6 @@
 ---
 title: "Deactivate existing user\u200b"
-id: 13051965
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051965-deactivate-existing-user
-collection: Offers Management/Settings/Roles
+slug: "offers-management/settings/roles/deactivate-existing-user"
 ---
 
 # Deactivate existing user​

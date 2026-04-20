@@ -1,9 +1,6 @@
 ---
 title: "Offer Management for Customers - FAQs"
-id: 13068349
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13068349-offer-management-for-customers-faqs
-collection: Offers Management/FAQ&#39;s - Offer Management
+slug: "offers-management/faq39s-offer-management/offer-management-for-customers-faqs"
 ---
 
 # Offer Management for Customers - FAQs

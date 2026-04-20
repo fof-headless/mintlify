@@ -1,9 +1,6 @@
 ---
 title: "Getting Started - Xoxoday Plum and Salesforce Integration"
-id: 9413632
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9413632-getting-started-xoxoday-plum-and-salesforce-integration
-collection: Integrations/Salesforce
+slug: "integrations/salesforce/getting-started-xoxoday-plum-and-salesforce-integration"
 ---
 
 # Getting Started - Xoxoday Plum and Salesforce Integration

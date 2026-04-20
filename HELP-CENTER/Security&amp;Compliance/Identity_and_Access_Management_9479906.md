@@ -1,9 +1,6 @@
 ---
 title: "Identity and Access Management"
-id: 9479906
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9479906-identity-and-access-management
-collection: Security&amp;Compliance
+slug: "securityampcompliance/identity-and-access-management"
 ---
 
 # Identity and Access Management

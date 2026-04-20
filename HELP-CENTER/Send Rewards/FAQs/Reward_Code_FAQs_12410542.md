@@ -1,9 +1,6 @@
 ---
 title: "Reward Code FAQs"
-id: 12410542
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12410542-reward-code-faqs
-collection: Send Rewards/FAQs 
+slug: "send-rewards/faqs/reward-code-faqs"
 ---
 
 # Reward Code FAQs

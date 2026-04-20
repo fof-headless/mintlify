@@ -1,9 +1,6 @@
 ---
 title: "Training and Awareness"
-id: 9479968
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9479968-training-and-awareness
-collection: Security&amp;Compliance
+slug: "securityampcompliance/training-and-awareness"
 ---
 
 # Training and Awareness

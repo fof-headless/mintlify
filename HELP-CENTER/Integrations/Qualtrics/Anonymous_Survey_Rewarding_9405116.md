@@ -1,9 +1,6 @@
 ---
 title: "Anonymous Survey Rewarding"
-id: 9405116
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9405116-anonymous-survey-rewarding
-collection: Integrations/Qualtrics
+slug: "integrations/qualtrics/anonymous-survey-rewarding"
 ---
 
 # Anonymous Survey Rewarding

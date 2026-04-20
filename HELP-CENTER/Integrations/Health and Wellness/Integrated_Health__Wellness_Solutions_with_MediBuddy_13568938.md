@@ -1,9 +1,6 @@
 ---
 title: "Integrated Health & Wellness Solutions with MediBuddy"
-id: 13568938
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13568938-integrated-health-wellness-solutions-with-medibuddy
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/integrated-health-wellness-solutions-with-medibuddy"
 ---
 
 # Integrated Health & Wellness Solutions with MediBuddy

@@ -1,9 +1,6 @@
 ---
 title: "Funding the Account"
-id: 10341684
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10341684-funding-the-account
-collection: Getting Started/Getting Started For Admins/Wallet Management
+slug: "getting-started/getting-started-for-admins/wallet-management/funding-the-account"
 ---
 
 # Funding the Account

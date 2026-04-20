@@ -1,9 +1,6 @@
 ---
 title: "Payment Methods"
-id: 9388446
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9388446-payment-methods
-collection: Getting Started/Getting Started For Admins/Wallet Management
+slug: "getting-started/getting-started-for-admins/wallet-management/payment-methods"
 ---
 
 # Payment Methods

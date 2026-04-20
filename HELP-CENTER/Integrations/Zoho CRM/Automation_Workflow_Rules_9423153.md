@@ -1,9 +1,6 @@
 ---
 title: "Automation: Workflow Rules"
-id: 9423153
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9423153-automation-workflow-rules
-collection: Integrations/Zoho CRM
+slug: "integrations/zoho-crm/automation-workflow-rules"
 ---
 
 # Automation: Workflow Rules

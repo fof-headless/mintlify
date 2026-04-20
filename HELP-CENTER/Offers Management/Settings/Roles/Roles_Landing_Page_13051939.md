@@ -1,9 +1,6 @@
 ---
 title: "Roles Landing Page\u200b"
-id: 13051939
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051939-roles-landing-page
-collection: Offers Management/Settings/Roles
+slug: "offers-management/settings/roles/roles-landing-page"
 ---
 
 # Roles Landing Page​

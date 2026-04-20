@@ -1,9 +1,6 @@
 ---
 title: "Dashboard Overview"
-id: 13052536
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052536-dashboard-overview
-collection: Offers Management/Offer Management for customers
+slug: "offers-management/offer-management-for-customers/dashboard-overview"
 ---
 
 # Dashboard Overview

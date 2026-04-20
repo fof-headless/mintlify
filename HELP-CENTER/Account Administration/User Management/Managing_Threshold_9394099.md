@@ -1,9 +1,6 @@
 ---
 title: "Managing Threshold"
-id: 9394099
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9394099-managing-threshold
-collection: Account Administration/User Management
+slug: "account-admin/user-management/managing-threshold"
 ---
 
 # Managing Threshold

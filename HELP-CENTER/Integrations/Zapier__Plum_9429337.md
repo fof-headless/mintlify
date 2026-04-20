@@ -1,9 +1,6 @@
 ---
 title: "Zapier + Plum"
-id: 9429337
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9429337-zapier-plum
-collection: Integrations
+slug: "integrations/zapier-plum"
 ---
 
 # Zapier + Plum

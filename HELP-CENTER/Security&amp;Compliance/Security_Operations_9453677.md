@@ -1,9 +1,6 @@
 ---
 title: "Security Operations"
-id: 9453677
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9453677-security-operations
-collection: Security&amp;Compliance
+slug: "securityampcompliance/security-operations"
 ---
 
 # Security Operations

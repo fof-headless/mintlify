@@ -1,9 +1,6 @@
 ---
 title: "Edit a User"
-id: 13051993
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051993-edit-a-user
-collection: Offers Management/Settings/Roles
+slug: "offers-management/settings/roles/edit-a-user"
 ---
 
 # Edit a User

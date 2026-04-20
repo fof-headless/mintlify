@@ -1,9 +1,6 @@
 ---
 title: "Using Qualtrics Workflow Extension to Send Rewards"
-id: 9404813
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9404813-using-qualtrics-workflow-extension-to-send-rewards
-collection: Integrations/Qualtrics
+slug: "integrations/qualtrics/using-qualtrics-workflow-extension-to-send-rewards"
 ---
 
 # Using Qualtrics Workflow Extension to Send Rewards

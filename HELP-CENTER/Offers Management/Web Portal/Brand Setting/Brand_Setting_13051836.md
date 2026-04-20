@@ -1,9 +1,6 @@
 ---
 title: "Brand Setting"
-id: 13051836
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051836-brand-setting
-collection: Offers Management/Web Portal/Brand Setting
+slug: "offers-management/web-portal/brand-setting/brand-setting"
 ---
 
 # Brand Setting

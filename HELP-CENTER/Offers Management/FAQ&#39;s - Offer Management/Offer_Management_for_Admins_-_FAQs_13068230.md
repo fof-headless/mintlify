@@ -1,9 +1,6 @@
 ---
 title: "Offer Management for Admins - FAQs"
-id: 13068230
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13068230-offer-management-for-admins-faqs
-collection: Offers Management/FAQ&#39;s - Offer Management
+slug: "offers-management/faq39s-offer-management/offer-management-for-admins-faqs"
 ---
 
 # Offer Management for Admins - FAQs

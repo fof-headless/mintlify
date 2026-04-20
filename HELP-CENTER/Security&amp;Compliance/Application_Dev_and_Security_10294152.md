@@ -1,9 +1,6 @@
 ---
 title: "Application, Dev and Security"
-id: 10294152
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294152-application-dev-and-security
-collection: Security&amp;Compliance
+slug: "securityampcompliance/application-dev-and-security"
 ---
 
 # Application, Dev and Security

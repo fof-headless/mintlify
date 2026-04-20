@@ -1,9 +1,6 @@
 ---
 title: "Employee Wellness Support with Samvedna Care"
-id: 12958092
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12958092-employee-wellness-support-with-samvedna-care
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/employee-wellness-support-with-samvedna-care"
 ---
 
 # Employee Wellness Support with Samvedna Care

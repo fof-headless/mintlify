@@ -1,9 +1,6 @@
 ---
 title: "Privacy and Security"
-id: 12389512
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12389512-privacy-and-security
-collection: Security&amp;Compliance/FAQs 
+slug: "securityampcompliance/faqs/privacy-and-security"
 ---
 
 # Privacy and Security

@@ -1,9 +1,6 @@
 ---
 title: "Security Operations & Technical Capabilities and Support"
-id: 9453706
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9453706-security-operations-technical-capabilities-and-support
-collection: Security&amp;Compliance
+slug: "securityampcompliance/security-operations-technical-capabilities-and-support"
 ---
 
 # Security Operations & Technical Capabilities and Support

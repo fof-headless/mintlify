@@ -1,9 +1,6 @@
 ---
 title: "Send 1-1 reward"
-id: 9414453
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9414453-send-1-1-reward
-collection: Integrations/Salesforce
+slug: "integrations/salesforce/send-1-1-reward"
 ---
 
 # Send 1-1 reward

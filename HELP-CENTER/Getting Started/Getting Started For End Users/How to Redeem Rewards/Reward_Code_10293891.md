@@ -1,9 +1,6 @@
 ---
 title: "Reward Code"
-id: 10293891
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293891-reward-code
-collection: Getting Started/Getting Started For End Users/How to Redeem Rewards
+slug: "getting-started/getting-started-for-end-users/how-to-redeem-rewards/reward-code"
 ---
 
 # Reward Code

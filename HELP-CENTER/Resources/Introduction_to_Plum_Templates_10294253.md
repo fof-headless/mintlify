@@ -1,9 +1,6 @@
 ---
 title: "Introduction to Plum Templates"
-id: 10294253
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294253-introduction-to-plum-templates
-collection: Resources 
+slug: "resources/introduction-to-plum-templates"
 ---
 
 # Introduction to Plum Templates

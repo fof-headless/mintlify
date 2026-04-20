@@ -1,9 +1,6 @@
 ---
 title: "Add Admin User"
-id: 9393966
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9393966-add-admin-user
-collection: Account Administration/User Management
+slug: "account-admin/user-management/add-admin-user"
 ---
 
 # Add Admin User

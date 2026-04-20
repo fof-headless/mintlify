@@ -1,9 +1,6 @@
 ---
 title: "History Module"
-id: 13052151
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052151-history-module
-collection: Offers Management/Offer Management for Merchants
+slug: "offers-management/offer-management-for-merchants/history-module"
 ---
 
 # History Module

@@ -1,9 +1,6 @@
 ---
 title: "Dental Care with Clove Dental"
-id: 13568883
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13568883-dental-care-with-clove-dental
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/dental-care-with-clove-dental"
 ---
 
 # Dental Care with Clove Dental

@@ -1,9 +1,6 @@
 ---
 title: "Reward Code Report"
-id: 9394999
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9394999-reward-code-report
-collection: Account Administration/Reporting
+slug: "account-admin/reporting/reward-code-report"
 ---
 
 # Reward Code Report

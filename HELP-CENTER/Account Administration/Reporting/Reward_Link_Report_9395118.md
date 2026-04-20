@@ -1,9 +1,6 @@
 ---
 title: "Reward Link Report"
-id: 9395118
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9395118-reward-link-report
-collection: Account Administration/Reporting
+slug: "account-admin/reporting/reward-link-report"
 ---
 
 # Reward Link Report

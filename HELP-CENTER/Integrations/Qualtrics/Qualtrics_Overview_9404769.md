@@ -1,9 +1,6 @@
 ---
 title: "Qualtrics: Overview"
-id: 9404769
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9404769-qualtrics-overview
-collection: Integrations/Qualtrics
+slug: "integrations/qualtrics/qualtrics-overview"
 ---
 
 # Qualtrics: Overview

@@ -1,9 +1,6 @@
 ---
 title: "Submitting Verification Details"
-id: 9388186
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9388186-submitting-verification-details
-collection: Getting Started/Getting Started For Admins/Account Verification
+slug: "getting-started/getting-started-for-admins/account-verification/submitting-verification-details"
 ---
 
 # Submitting Verification Details

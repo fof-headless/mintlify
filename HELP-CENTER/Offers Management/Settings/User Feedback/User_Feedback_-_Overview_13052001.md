@@ -1,9 +1,6 @@
 ---
 title: "User Feedback - Overview"
-id: 13052001
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052001-user-feedback-overview
-collection: Offers Management/Settings/User Feedback
+slug: "offers-management/settings/user-feedback/user-feedback-overview"
 ---
 
 # User Feedback - Overview

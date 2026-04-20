@@ -1,9 +1,6 @@
 ---
 title: "Comprehensive Flexibility & Mobility Wellness with STRETCHIT"
-id: 14013207
-state: draft
-url: None
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/comprehensive-flexibility-mobility-wellness-with-stretchit"
 ---
 
 # Comprehensive Flexibility & Mobility Wellness with STRETCHIT

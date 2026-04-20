@@ -1,9 +1,6 @@
 ---
 title: "Salesforce Loyalty Onboarding Guide for Xoxoday Plum"
-id: 10660582
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10660582-salesforce-loyalty-onboarding-guide-for-xoxoday-plum
-collection: Integrations/Salesforce Loyalty Cloud
+slug: "integrations/salesforce-loyalty-cloud/salesforce-loyalty-onboarding-guide-for-xoxoday-plum"
 ---
 
 # Salesforce Loyalty Onboarding Guide for Xoxoday Plum

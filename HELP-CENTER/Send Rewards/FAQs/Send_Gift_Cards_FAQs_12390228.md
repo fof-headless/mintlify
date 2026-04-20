@@ -1,9 +1,6 @@
 ---
 title: "Send Gift Cards FAQs"
-id: 12390228
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12390228-send-gift-cards-faqs
-collection: Send Rewards/FAQs 
+slug: "send-rewards/faqs/send-gift-cards-faqs"
 ---
 
 # Send Gift Cards FAQs

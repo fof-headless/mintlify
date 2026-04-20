@@ -1,9 +1,6 @@
 ---
 title: "Creating and Managing Offers"
-id: 13052110
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052110-creating-and-managing-offers
-collection: Offers Management/Offer Management for Merchants
+slug: "offers-management/offer-management-for-merchants/creating-and-managing-offers"
 ---
 
 # Creating and Managing Offers

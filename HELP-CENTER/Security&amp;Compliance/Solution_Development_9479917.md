@@ -1,9 +1,6 @@
 ---
 title: "Solution Development"
-id: 9479917
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9479917-solution-development
-collection: Security&amp;Compliance
+slug: "securityampcompliance/solution-development"
 ---
 
 # Solution Development

@@ -1,9 +1,6 @@
 ---
 title: "Track the offers of the selected web portal\u200b"
-id: 13051815
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051815-track-the-offers-of-the-selected-web-portal
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/track-the-offers-of-the-selected-web-portal"
 ---
 
 # Track the offers of the selected web portal​

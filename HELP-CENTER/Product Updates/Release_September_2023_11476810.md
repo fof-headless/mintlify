@@ -1,9 +1,6 @@
 ---
 title: "Release September 2023"
-id: 11476810
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476810-release-september-2023
-collection: Product Updates
+slug: "product-updates/release-september-2023"
 ---
 
 # Release September 2023

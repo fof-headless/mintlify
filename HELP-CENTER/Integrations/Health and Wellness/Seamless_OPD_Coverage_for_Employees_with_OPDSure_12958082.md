@@ -1,9 +1,6 @@
 ---
 title: "Seamless OPD Coverage for Employees with OPDSure"
-id: 12958082
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12958082-seamless-opd-coverage-for-employees-with-opdsure
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/seamless-opd-coverage-for-employees-with-opdsure"
 ---
 
 # Seamless OPD Coverage for Employees with OPDSure

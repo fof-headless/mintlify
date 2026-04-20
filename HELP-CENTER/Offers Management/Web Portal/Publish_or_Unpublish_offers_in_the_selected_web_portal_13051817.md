@@ -1,9 +1,6 @@
 ---
 title: "Publish or Unpublish offers in the selected web portal\u200b"
-id: 13051817
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051817-publish-or-unpublish-offers-in-the-selected-web-portal
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/publish-or-unpublish-offers-in-the-selected-web-portal"
 ---
 
 # Publish or Unpublish offers in the selected web portal​

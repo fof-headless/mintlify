@@ -1,9 +1,6 @@
 ---
 title: "Comprehensive Flexibility & Mobility Wellness with STRETCHIT"
-id: 14013225
-state: published
-url: https://help.plum.xoxoday.com/en/articles/14013225-comprehensive-flexibility-mobility-wellness-with-stretchit
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/comprehensive-flexibility-mobility-wellness-with-stretchit"
 ---
 
 # Comprehensive Flexibility & Mobility Wellness with STRETCHIT

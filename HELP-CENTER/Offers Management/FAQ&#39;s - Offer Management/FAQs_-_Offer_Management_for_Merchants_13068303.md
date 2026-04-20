@@ -1,9 +1,6 @@
 ---
 title: "FAQ's - Offer Management for Merchants"
-id: 13068303
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13068303-faq-s-offer-management-for-merchants
-collection: Offers Management/FAQ&#39;s - Offer Management
+slug: "offers-management/faq39s-offer-management/faqs-offer-management-for-merchants"
 ---
 
 # FAQ's - Offer Management for Merchants

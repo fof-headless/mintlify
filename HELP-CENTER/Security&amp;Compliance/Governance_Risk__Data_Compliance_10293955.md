@@ -1,9 +1,6 @@
 ---
 title: "Governance, Risk, & Data Compliance"
-id: 10293955
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293955-governance-risk-data-compliance
-collection: Security&amp;Compliance
+slug: "securityampcompliance/governance-risk-data-compliance"
 ---
 
 # Governance, Risk, & Data Compliance

@@ -1,9 +1,6 @@
 ---
 title: "Preventive Health Checkups with Thyrocare"
-id: 14013797
-state: published
-url: https://help.plum.xoxoday.com/en/articles/14013797-preventive-health-checkups-with-thyrocare
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/preventive-health-checkups-with-thyrocare"
 ---
 
 # Preventive Health Checkups with Thyrocare

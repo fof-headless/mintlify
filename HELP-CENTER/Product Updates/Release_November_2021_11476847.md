@@ -1,9 +1,6 @@
 ---
 title: "Release November 2021"
-id: 11476847
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476847-release-november-2021
-collection: Product Updates
+slug: "product-updates/release-november-2021"
 ---
 
 # Release November 2021

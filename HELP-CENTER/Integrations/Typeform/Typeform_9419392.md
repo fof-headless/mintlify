@@ -1,9 +1,6 @@
 ---
 title: "Typeform"
-id: 9419392
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9419392-typeform
-collection: Integrations/Typeform
+slug: "integrations/typeform/typeform"
 ---
 
 # Typeform

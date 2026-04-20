@@ -1,9 +1,6 @@
 ---
 title: "Customer Module"
-id: 13052123
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052123-customer-module
-collection: Offers Management/Offer Management for Merchants
+slug: "offers-management/offer-management-for-merchants/customer-module"
 ---
 
 # Customer Module

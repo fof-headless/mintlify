@@ -1,9 +1,6 @@
 ---
 title: "Viewing User Roles and Access Permissions"
-id: 13051956
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051956-viewing-user-roles-and-access-permissions
-collection: Offers Management/Settings/Roles
+slug: "offers-management/settings/roles/viewing-user-roles-and-access-permissions"
 ---
 
 # Viewing User Roles and Access Permissions

@@ -1,9 +1,6 @@
 ---
 title: "SMS and WhatsApp Message Pricing"
-id: 12809401
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12809401-sms-and-whatsapp-message-pricing
-collection: Send Rewards
+slug: "send-rewards/sms-and-whatsapp-message-pricing"
 ---
 
 # SMS and WhatsApp Message Pricing

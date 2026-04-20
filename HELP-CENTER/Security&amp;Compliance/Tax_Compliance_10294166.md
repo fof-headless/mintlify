@@ -1,9 +1,6 @@
 ---
 title: "Tax Compliance"
-id: 10294166
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294166-tax-compliance
-collection: Security&amp;Compliance
+slug: "securityampcompliance/tax-compliance"
 ---
 
 # Tax Compliance

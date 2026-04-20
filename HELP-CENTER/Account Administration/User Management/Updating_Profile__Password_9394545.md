@@ -1,9 +1,6 @@
 ---
 title: "Updating Profile & Password"
-id: 9394545
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9394545-updating-profile-password
-collection: Account Administration/User Management
+slug: "account-admin/user-management/updating-profile-password"
 ---
 
 # Updating Profile & Password

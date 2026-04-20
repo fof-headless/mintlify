@@ -1,9 +1,6 @@
 ---
 title: "Changing Billing Address During Wallet Recharge"
-id: 12838984
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12838984-changing-billing-address-during-wallet-recharge
-collection: Getting Started/Getting Started For Admins
+slug: "getting-started/getting-started-for-admins/changing-billing-address-during-wallet-recharge"
 ---
 
 # Changing Billing Address During Wallet Recharge

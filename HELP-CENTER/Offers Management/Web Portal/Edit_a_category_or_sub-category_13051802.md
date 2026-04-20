@@ -1,9 +1,6 @@
 ---
 title: "Edit a category or sub-category\u200b"
-id: 13051802
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051802-edit-a-category-or-sub-category
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/edit-a-category-or-sub-category"
 ---
 
 # Edit a category or sub-category​

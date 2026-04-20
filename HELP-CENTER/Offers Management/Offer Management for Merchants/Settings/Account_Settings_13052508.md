@@ -1,9 +1,6 @@
 ---
 title: "Account Settings"
-id: 13052508
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052508-account-settings
-collection: Offers Management/Offer Management for Merchants/Settings
+slug: "offers-management/offer-management-for-merchants/settings/account-settings"
 ---
 
 # Account Settings

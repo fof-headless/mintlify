@@ -1,9 +1,6 @@
 ---
 title: "Account Verification: Overview"
-id: 9388003
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9388003-account-verification-overview
-collection: Getting Started/Getting Started For Admins/Account Verification
+slug: "getting-started/getting-started-for-admins/account-verification/account-verification-overview"
 ---
 
 # Account Verification: Overview

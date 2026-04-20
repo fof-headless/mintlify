@@ -1,9 +1,6 @@
 ---
 title: "Release February 2022"
-id: 11476841
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476841-release-february-2022
-collection: Product Updates
+slug: "product-updates/release-february-2022"
 ---
 
 # Release February 2022

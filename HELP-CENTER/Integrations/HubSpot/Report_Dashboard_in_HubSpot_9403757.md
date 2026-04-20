@@ -1,9 +1,6 @@
 ---
 title: "Report Dashboard in HubSpot"
-id: 9403757
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9403757-report-dashboard-in-hubspot
-collection: Integrations/HubSpot
+slug: "integrations/hubspot/report-dashboard-in-hubspot"
 ---
 
 # Report Dashboard in HubSpot

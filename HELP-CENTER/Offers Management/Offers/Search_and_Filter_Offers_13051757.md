@@ -1,9 +1,6 @@
 ---
 title: "Search and Filter Offers"
-id: 13051757
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051757-search-and-filter-offers
-collection: Offers Management/Offers
+slug: "offers-management/offers/search-and-filter-offers"
 ---
 
 # Search and Filter Offers

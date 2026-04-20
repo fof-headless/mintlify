@@ -1,9 +1,6 @@
 ---
 title: "Web Portals Management"
-id: 13051780
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051780-web-portals-management
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/web-portals-management"
 ---
 
 # Web Portals Management

@@ -1,9 +1,6 @@
 ---
 title: "Create an offer"
-id: 13051742
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051742-create-an-offer
-collection: Offers Management/Offers
+slug: "offers-management/offers/create-an-offer"
 ---
 
 # Create an offer

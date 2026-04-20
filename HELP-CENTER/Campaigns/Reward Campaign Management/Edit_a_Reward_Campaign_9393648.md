@@ -1,9 +1,6 @@
 ---
 title: "Edit a Reward Campaign"
-id: 9393648
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9393648-edit-a-reward-campaign
-collection: Campaigns/Reward Campaign Management
+slug: "campaigns/reward-campaign-management/edit-a-reward-campaign"
 ---
 
 # Edit a Reward Campaign

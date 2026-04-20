@@ -1,9 +1,6 @@
 ---
 title: "Subscription"
-id: 13052517
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052517-subscription
-collection: Offers Management/Offer Management for Merchants/Settings
+slug: "offers-management/offer-management-for-merchants/settings/subscription"
 ---
 
 # Subscription

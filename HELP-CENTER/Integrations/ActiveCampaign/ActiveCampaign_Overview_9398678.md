@@ -1,9 +1,6 @@
 ---
 title: "ActiveCampaign: Overview"
-id: 9398678
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9398678-activecampaign-overview
-collection: Integrations/ActiveCampaign
+slug: "integrations/activecampaign/activecampaign-overview"
 ---
 
 # ActiveCampaign: Overview

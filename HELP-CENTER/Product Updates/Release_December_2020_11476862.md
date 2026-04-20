@@ -1,9 +1,6 @@
 ---
 title: "Release December 2020"
-id: 11476862
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476862-release-december-2020
-collection: Product Updates
+slug: "product-updates/release-december-2020"
 ---
 
 # Release December 2020

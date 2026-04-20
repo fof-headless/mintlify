@@ -1,9 +1,6 @@
 ---
 title: "Release November 2025"
-id: 13271392
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13271392-release-november-2025
-collection: Product Updates
+slug: "product-updates/release-november-2025"
 ---
 
 # Release November 2025

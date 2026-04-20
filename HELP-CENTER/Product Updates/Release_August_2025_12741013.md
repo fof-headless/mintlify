@@ -1,9 +1,6 @@
 ---
 title: "Release August 2025"
-id: 12741013
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12741013-release-august-2025
-collection: Product Updates
+slug: "product-updates/release-august-2025"
 ---
 
 # Release August 2025

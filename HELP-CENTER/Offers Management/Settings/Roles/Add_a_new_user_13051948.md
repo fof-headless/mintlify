@@ -1,9 +1,6 @@
 ---
 title: "Add a new user"
-id: 13051948
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051948-add-a-new-user
-collection: Offers Management/Settings/Roles
+slug: "offers-management/settings/roles/add-a-new-user"
 ---
 
 # Add a new user

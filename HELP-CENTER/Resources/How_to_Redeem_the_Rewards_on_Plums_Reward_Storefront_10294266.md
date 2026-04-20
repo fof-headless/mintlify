@@ -1,9 +1,6 @@
 ---
 title: "How to Redeem the Rewards on Plum\u2019s Reward Storefront?"
-id: 10294266
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294266-how-to-redeem-the-rewards-on-plum-s-reward-storefront
-collection: Resources 
+slug: "resources/how-to-redeem-the-rewards-on-plums-reward-storefront"
 ---
 
 # How to Redeem the Rewards on Plum’s Reward Storefront?

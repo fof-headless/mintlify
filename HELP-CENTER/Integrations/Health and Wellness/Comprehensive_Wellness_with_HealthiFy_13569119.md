@@ -1,9 +1,6 @@
 ---
 title: "Comprehensive Wellness with HealthiFy"
-id: 13569119
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13569119-comprehensive-wellness-with-healthify
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/comprehensive-wellness-with-healthify"
 ---
 
 # Comprehensive Wellness with HealthiFy

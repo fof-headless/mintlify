@@ -1,9 +1,6 @@
 ---
 title: "Release August 2023"
-id: 11476813
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476813-release-august-2023
-collection: Product Updates
+slug: "product-updates/release-august-2023"
 ---
 
 # Release August 2023

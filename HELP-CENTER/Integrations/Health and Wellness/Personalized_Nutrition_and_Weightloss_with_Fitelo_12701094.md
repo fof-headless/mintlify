@@ -1,9 +1,6 @@
 ---
 title: "Personalized Nutrition and Weightloss with Fitelo"
-id: 12701094
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12701094-personalized-nutrition-and-weightloss-with-fitelo
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/personalized-nutrition-and-weightloss-with-fitelo"
 ---
 
 # Personalized Nutrition and Weightloss with Fitelo

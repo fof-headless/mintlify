@@ -1,9 +1,6 @@
 ---
 title: "Plum Gift Cards API Report"
-id: 9394878
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9394878-plum-gift-cards-api-report
-collection: Account Administration/Reporting
+slug: "account-admin/reporting/plum-gift-cards-api-report"
 ---
 
 # Plum Gift Cards API Report

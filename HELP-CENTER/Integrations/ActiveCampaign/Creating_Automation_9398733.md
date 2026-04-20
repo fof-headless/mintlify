@@ -1,9 +1,6 @@
 ---
 title: "Creating Automation"
-id: 9398733
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9398733-creating-automation
-collection: Integrations/ActiveCampaign
+slug: "integrations/activecampaign/creating-automation"
 ---
 
 # Creating Automation

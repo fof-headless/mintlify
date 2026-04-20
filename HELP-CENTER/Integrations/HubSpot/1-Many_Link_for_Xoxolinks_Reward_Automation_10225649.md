@@ -1,9 +1,6 @@
 ---
 title: "1-Many Link for Xoxolink\u2019s Reward Automation"
-id: 10225649
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10225649-1-many-link-for-xoxolink-s-reward-automation
-collection: Integrations/HubSpot
+slug: "integrations/hubspot/1-many-link-for-xoxolinks-reward-automation"
 ---
 
 # 1-Many Link for Xoxolink’s Reward Automation

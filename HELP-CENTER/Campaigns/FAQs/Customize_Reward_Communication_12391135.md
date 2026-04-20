@@ -1,9 +1,6 @@
 ---
 title: "Customize Reward Communication"
-id: 12391135
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12391135-customize-reward-communication
-collection: Campaigns/FAQs
+slug: "campaigns/faqs/customize-reward-communication"
 ---
 
 # Customize Reward Communication

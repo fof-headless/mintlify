@@ -1,9 +1,6 @@
 ---
 title: "Holistic Fitness & Wellness with Cult.fit"
-id: 13568955
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13568955-holistic-fitness-wellness-with-cult-fit
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/holistic-fitness-wellness-with-cultfit"
 ---
 
 # Holistic Fitness & Wellness with Cult.fit

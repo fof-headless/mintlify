@@ -1,9 +1,6 @@
 ---
 title: "Admin/Business"
-id: 9481232
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9481232-admin-business
-collection: Security&amp;Compliance
+slug: "securityampcompliance/adminbusiness"
 ---
 
 # Admin/Business

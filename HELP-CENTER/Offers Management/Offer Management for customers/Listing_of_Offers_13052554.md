@@ -1,9 +1,6 @@
 ---
 title: "Listing of Offers"
-id: 13052554
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052554-listing-of-offers
-collection: Offers Management/Offer Management for customers
+slug: "offers-management/offer-management-for-customers/listing-of-offers"
 ---
 
 # Listing of Offers

@@ -1,9 +1,6 @@
 ---
 title: "Zoho People"
-id: 9428546
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9428546-zoho-people
-collection: Integrations
+slug: "integrations/zoho-people"
 ---
 
 # Zoho People

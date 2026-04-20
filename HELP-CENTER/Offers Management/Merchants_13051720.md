@@ -1,9 +1,6 @@
 ---
 title: "Merchants"
-id: 13051720
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051720-merchants
-collection: Offers Management
+slug: "offers-management/merchants"
 ---
 
 # Merchants

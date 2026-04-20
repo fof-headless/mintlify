@@ -1,9 +1,6 @@
 ---
 title: "Viewing Reports & Insights"
-id: 13051877
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051877-viewing-reports-insights
-collection: Offers Management/Reports
+slug: "offers-management/reports/viewing-reports-insights"
 ---
 
 # Viewing Reports & Insights

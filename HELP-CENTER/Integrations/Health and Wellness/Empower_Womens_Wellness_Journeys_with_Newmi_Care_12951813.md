@@ -1,9 +1,6 @@
 ---
 title: "Empower Women\u2019s Wellness Journeys with Newmi Care"
-id: 12951813
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12951813-empower-women-s-wellness-journeys-with-newmi-care
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/empower-womens-wellness-journeys-with-newmi-care"
 ---
 
 # Empower Women’s Wellness Journeys with Newmi Care

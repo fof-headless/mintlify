@@ -1,9 +1,6 @@
 ---
 title: "Wellbeing Reimagined with Fitterfly"
-id: 13568926
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13568926-wellbeing-reimagined-with-fitterfly
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/wellbeing-reimagined-with-fitterfly"
 ---
 
 # Wellbeing Reimagined with Fitterfly

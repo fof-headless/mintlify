@@ -1,9 +1,6 @@
 ---
 title: "Account Management FAQs"
-id: 12391878
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12391878-account-management-faqs
-collection: Account Settings
+slug: "account-settings/account-management-faqs"
 ---
 
 # Account Management FAQs

@@ -1,9 +1,6 @@
 ---
 title: "Performance and Reliability"
-id: 12411621
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12411621-performance-and-reliability
-collection: Getting Started/FAQs
+slug: "getting-started/faqs/performance-and-reliability"
 ---
 
 # Performance and Reliability

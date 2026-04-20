@@ -1,9 +1,6 @@
 ---
 title: "Virtual PayPal International"
-id: 9439647
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9439647-virtual-paypal-international
-collection: Prepaid Card
+slug: "prepaid-cards/virtual-paypal-international"
 ---
 
 # Virtual PayPal International

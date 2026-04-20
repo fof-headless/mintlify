@@ -1,9 +1,6 @@
 ---
 title: "Brand Search"
-id: 13051850
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051850-brand-search
-collection: Offers Management/Web Portal/Brand Setting
+slug: "offers-management/web-portal/brand-setting/brand-search"
 ---
 
 # Brand Search

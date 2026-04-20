@@ -1,9 +1,6 @@
 ---
 title: "Add category or sub-category\u200b"
-id: 13051794
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051794-add-category-or-sub-category
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/add-category-or-sub-category"
 ---
 
 # Add category or sub-category​

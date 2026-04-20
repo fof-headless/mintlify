@@ -1,9 +1,6 @@
 ---
 title: "Empower Employee Mental Wellness with Your DOST"
-id: 13568950
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13568950-empower-employee-mental-wellness-with-your-dost
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/empower-employee-mental-wellness-with-your-dost"
 ---
 
 # Empower Employee Mental Wellness with Your DOST

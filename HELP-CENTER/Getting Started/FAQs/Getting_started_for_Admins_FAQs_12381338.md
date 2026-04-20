@@ -1,9 +1,6 @@
 ---
 title: "Getting started for Admins FAQs"
-id: 12381338
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12381338-getting-started-for-admins-faqs
-collection: Getting Started/FAQs
+slug: "getting-started/faqs/getting-started-for-admins-faqs"
 ---
 
 # Getting started for Admins FAQs

@@ -1,9 +1,6 @@
 ---
 title: "Release December 2024"
-id: 11476805
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476805-release-december-2024
-collection: Product Updates
+slug: "product-updates/release-december-2024"
 ---
 
 # Release December 2024

@@ -1,9 +1,6 @@
 ---
 title: "Removing an Admin User"
-id: 9394337
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9394337-removing-an-admin-user
-collection: Account Administration/User Management
+slug: "account-admin/user-management/removing-an-admin-user"
 ---
 
 # Removing an Admin User

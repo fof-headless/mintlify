@@ -1,9 +1,6 @@
 ---
 title: "Delete offer from the selected web portal\u200b"
-id: 13051825
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051825-delete-offer-from-the-selected-web-portal
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/delete-offer-from-the-selected-web-portal"
 ---
 
 # Delete offer from the selected web portal​

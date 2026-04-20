@@ -1,9 +1,6 @@
 ---
 title: "Viewing Reports"
-id: 13052176
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052176-viewing-reports
-collection: Offers Management/Offer Management for Merchants
+slug: "offers-management/offer-management-for-merchants/viewing-reports"
 ---
 
 # Viewing Reports

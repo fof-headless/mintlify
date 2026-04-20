@@ -1,9 +1,6 @@
 ---
 title: "Activate a deactivated user\u200b"
-id: 13051983
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051983-activate-a-deactivated-user
-collection: Offers Management/Settings/Roles
+slug: "offers-management/settings/roles/activate-a-deactivated-user"
 ---
 
 # Activate a deactivated user​

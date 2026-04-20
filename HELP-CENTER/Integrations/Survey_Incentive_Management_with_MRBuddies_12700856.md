@@ -1,9 +1,6 @@
 ---
 title: "Survey Incentive Management with MRBuddies"
-id: 12700856
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12700856-survey-incentive-management-with-mrbuddies
-collection: Integrations
+slug: "integrations/survey-incentive-management-with-mrbuddies"
 ---
 
 # Survey Incentive Management with MRBuddies

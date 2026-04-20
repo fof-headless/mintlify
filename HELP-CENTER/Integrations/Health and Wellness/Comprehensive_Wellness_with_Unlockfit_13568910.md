@@ -1,9 +1,6 @@
 ---
 title: "Comprehensive Wellness with Unlock.fit"
-id: 13568910
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13568910-comprehensive-wellness-with-unlock-fit
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/comprehensive-wellness-with-unlockfit"
 ---
 
 # Comprehensive Wellness with Unlock.fit

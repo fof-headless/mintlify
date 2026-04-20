@@ -1,9 +1,6 @@
 ---
 title: "Offer Management - Product Tour Videos"
-id: 13068142
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13068142-offer-management-product-tour-videos
-collection: Offers Management
+slug: "offers-management/offer-management-product-tour-videos"
 ---
 
 # Offer Management - Product Tour Videos

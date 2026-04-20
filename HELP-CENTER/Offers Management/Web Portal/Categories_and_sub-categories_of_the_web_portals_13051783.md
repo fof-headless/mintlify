@@ -1,9 +1,6 @@
 ---
 title: "Categories and sub-categories of the web portals\u200b"
-id: 13051783
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051783-categories-and-sub-categories-of-the-web-portals
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/categories-and-sub-categories-of-the-web-portals"
 ---
 
 # Categories and sub-categories of the web portals​

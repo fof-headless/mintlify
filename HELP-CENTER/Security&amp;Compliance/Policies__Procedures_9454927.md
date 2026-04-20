@@ -1,9 +1,6 @@
 ---
 title: "Policies & Procedures"
-id: 9454927
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9454927-policies-procedures
-collection: Security&amp;Compliance
+slug: "securityampcompliance/policies-procedures"
 ---
 
 # Policies & Procedures

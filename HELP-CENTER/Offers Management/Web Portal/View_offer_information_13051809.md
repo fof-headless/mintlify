@@ -1,9 +1,6 @@
 ---
 title: "View offer information\u200b"
-id: 13051809
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051809-view-offer-information
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/view-offer-information"
 ---
 
 # View offer information​

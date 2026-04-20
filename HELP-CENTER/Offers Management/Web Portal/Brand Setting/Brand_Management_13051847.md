@@ -1,9 +1,6 @@
 ---
 title: "Brand Management"
-id: 13051847
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051847-brand-management
-collection: Offers Management/Web Portal/Brand Setting
+slug: "offers-management/web-portal/brand-setting/brand-management"
 ---
 
 # Brand Management

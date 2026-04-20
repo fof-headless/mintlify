@@ -1,9 +1,6 @@
 ---
 title: "Edit or Delete User Feedback\u200b"
-id: 13052026
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052026-edit-or-delete-user-feedback
-collection: Offers Management/Settings/User Feedback
+slug: "offers-management/settings/user-feedback/edit-or-delete-user-feedback"
 ---
 
 # Edit or Delete User Feedback​

@@ -1,9 +1,6 @@
 ---
 title: "Setting up Salesforce Integration"
-id: 9414377
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9414377-setting-up-salesforce-integration
-collection: Integrations/Salesforce
+slug: "integrations/salesforce/setting-up-salesforce-integration"
 ---
 
 # Setting up Salesforce Integration

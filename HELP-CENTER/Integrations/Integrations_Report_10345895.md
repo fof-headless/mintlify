@@ -1,9 +1,6 @@
 ---
 title: "Integrations Report"
-id: 10345895
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10345895-integrations-report
-collection: Integrations
+slug: "integrations/integrations-report"
 ---
 
 # Integrations Report

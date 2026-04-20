@@ -1,9 +1,6 @@
 ---
 title: "SAP Client Registration with Xoxoday for Stores Redemption"
-id: 9420431
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9420431-sap-client-registration-with-xoxoday-for-stores-redemption
-collection: Integrations/SAP Successfactors
+slug: "integrations/sap-successfactors/sap-client-registration-with-xoxoday-for-stores-redemption"
 ---
 
 # SAP Client Registration with Xoxoday for Stores Redemption

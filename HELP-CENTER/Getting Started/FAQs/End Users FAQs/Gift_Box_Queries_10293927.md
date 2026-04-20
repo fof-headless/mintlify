@@ -1,9 +1,6 @@
 ---
 title: "Gift Box Queries"
-id: 10293927
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293927-gift-box-queries
-collection: Getting Started/FAQs/End Users FAQs
+slug: "getting-started/faqs/end-users-faqs/gift-box-queries"
 ---
 
 # Gift Box Queries

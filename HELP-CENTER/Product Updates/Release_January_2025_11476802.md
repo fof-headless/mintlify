@@ -1,9 +1,6 @@
 ---
 title: "Release January 2025"
-id: 11476802
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476802-release-january-2025
-collection: Product Updates
+slug: "product-updates/release-january-2025"
 ---
 
 # Release January 2025

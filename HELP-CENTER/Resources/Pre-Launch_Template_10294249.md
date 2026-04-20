@@ -1,9 +1,6 @@
 ---
 title: "Pre-Launch Template"
-id: 10294249
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294249-pre-launch-template
-collection: Resources 
+slug: "resources/pre-launch-template"
 ---
 
 # Pre-Launch Template

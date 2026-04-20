@@ -1,9 +1,6 @@
 ---
 title: "Virtual Visa Card"
-id: 9446874
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9446874-virtual-visa-card
-collection: Prepaid Card
+slug: "prepaid-cards/virtual-visa-card"
 ---
 
 # Virtual Visa Card

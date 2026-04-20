@@ -1,9 +1,6 @@
 ---
 title: "Reward Points Reports"
-id: 9395141
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9395141-reward-points-reports
-collection: Account Administration/Reporting
+slug: "account-admin/reporting/reward-points-reports"
 ---
 
 # Reward Points Reports

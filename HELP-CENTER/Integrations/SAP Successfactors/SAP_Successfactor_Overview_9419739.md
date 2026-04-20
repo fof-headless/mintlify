@@ -1,9 +1,6 @@
 ---
 title: "SAP Successfactor: Overview"
-id: 9419739
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9419739-sap-successfactor-overview
-collection: Integrations/SAP Successfactors
+slug: "integrations/sap-successfactors/sap-successfactor-overview"
 ---
 
 # SAP Successfactor: Overview

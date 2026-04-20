@@ -1,9 +1,6 @@
 ---
 title: "Finance Compliance"
-id: 9481236
-state: draft
-url: None
-collection: Security&amp;Compliance
+slug: "securityampcompliance/finance-compliance"
 ---
 
 # Finance Compliance

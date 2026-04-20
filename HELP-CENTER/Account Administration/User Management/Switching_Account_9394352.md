@@ -1,9 +1,6 @@
 ---
 title: "Switching Account"
-id: 9394352
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9394352-switching-account
-collection: Account Administration/User Management
+slug: "account-admin/user-management/switching-account"
 ---
 
 # Switching Account

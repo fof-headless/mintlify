@@ -1,9 +1,6 @@
 ---
 title: "Getting started for End Users FAQs"
-id: 10225703
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10225703-getting-started-for-end-users-faqs
-collection: Getting Started/FAQs/End Users FAQs
+slug: "getting-started/faqs/end-users-faqs/getting-started-for-end-users-faqs"
 ---
 
 # Getting started for End Users FAQs

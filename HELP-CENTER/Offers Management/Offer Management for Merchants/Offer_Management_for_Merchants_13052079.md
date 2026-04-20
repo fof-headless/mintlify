@@ -1,9 +1,6 @@
 ---
 title: "Offer Management for Merchants"
-id: 13052079
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13052079-offer-management-for-merchants
-collection: Offers Management/Offer Management for Merchants
+slug: "offers-management/offer-management-for-merchants/offer-management-for-merchants"
 ---
 
 # Offer Management for Merchants

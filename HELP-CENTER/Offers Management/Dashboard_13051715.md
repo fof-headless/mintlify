@@ -1,9 +1,6 @@
 ---
 title: "Dashboard"
-id: 13051715
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051715-dashboard
-collection: Offers Management
+slug: "offers-management/dashboard"
 ---
 
 # Dashboard

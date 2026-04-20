@@ -1,9 +1,6 @@
 ---
 title: "Release October 2022"
-id: 11476833
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476833-release-october-2022
-collection: Product Updates
+slug: "product-updates/release-october-2022"
 ---
 
 # Release October 2022

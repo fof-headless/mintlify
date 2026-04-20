@@ -1,9 +1,6 @@
 ---
 title: "Web Portal"
-id: 13051774
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051774-web-portal
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/web-portal"
 ---
 
 # Web Portal

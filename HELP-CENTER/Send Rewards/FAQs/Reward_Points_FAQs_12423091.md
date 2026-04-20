@@ -1,9 +1,6 @@
 ---
 title: "Reward Points FAQs"
-id: 12423091
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12423091-reward-points-faqs
-collection: Send Rewards/FAQs 
+slug: "send-rewards/faqs/reward-points-faqs"
 ---
 
 # Reward Points FAQs

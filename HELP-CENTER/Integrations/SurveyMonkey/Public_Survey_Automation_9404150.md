@@ -1,9 +1,6 @@
 ---
 title: "Public Survey Automation"
-id: 9404150
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9404150-public-survey-automation
-collection: Integrations/SurveyMonkey
+slug: "integrations/surveymonkey/public-survey-automation"
 ---
 
 # Public Survey Automation

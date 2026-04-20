@@ -1,9 +1,6 @@
 ---
 title: "Workflow based Reward Automation"
-id: 11483885
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11483885-workflow-based-reward-automation
-collection: Integrations/HubSpot
+slug: "integrations/hubspot/workflow-based-reward-automation"
 ---
 
 # Workflow based Reward Automation

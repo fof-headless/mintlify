@@ -1,9 +1,6 @@
 ---
 title: "Cloud Security Alliance"
-id: 9481222
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9481222-cloud-security-alliance
-collection: Security&amp;Compliance
+slug: "securityampcompliance/cloud-security-alliance"
 ---
 
 # Cloud Security Alliance

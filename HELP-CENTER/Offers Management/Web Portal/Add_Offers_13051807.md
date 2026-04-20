@@ -1,9 +1,6 @@
 ---
 title: "Add Offers"
-id: 13051807
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051807-add-offers
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/add-offers"
 ---
 
 # Add Offers

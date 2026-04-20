@@ -1,9 +1,6 @@
 ---
 title: "Employee Wellness Sessions with 1to1 help"
-id: 13221471
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13221471-employee-wellness-sessions-with-1to1-help
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/employee-wellness-sessions-with-1to1-help"
 ---
 
 # Employee Wellness Sessions with 1to1 help

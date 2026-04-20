@@ -1,9 +1,6 @@
 ---
 title: "Release September 2021"
-id: 11476853
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476853-release-september-2021
-collection: Product Updates
+slug: "product-updates/release-september-2021"
 ---
 
 # Release September 2021

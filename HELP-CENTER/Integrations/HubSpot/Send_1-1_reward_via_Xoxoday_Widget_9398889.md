@@ -1,9 +1,6 @@
 ---
 title: "Send 1-1 reward via Xoxoday Widget"
-id: 9398889
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9398889-send-1-1-reward-via-xoxoday-widget
-collection: Integrations/HubSpot
+slug: "integrations/hubspot/send-1-1-reward-via-xoxoday-widget"
 ---
 
 # Send 1-1 reward via Xoxoday Widget

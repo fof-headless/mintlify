@@ -1,9 +1,6 @@
 ---
 title: "Logging in"
-id: 13051707
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051707-logging-in
-collection: Offers Management
+slug: "offers-management/logging-in"
 ---
 
 # Logging in

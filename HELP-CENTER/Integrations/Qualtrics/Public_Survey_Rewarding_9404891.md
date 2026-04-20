@@ -1,9 +1,6 @@
 ---
 title: "Public Survey Rewarding"
-id: 9404891
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9404891-public-survey-rewarding
-collection: Integrations/Qualtrics
+slug: "integrations/qualtrics/public-survey-rewarding"
 ---
 
 # Public Survey Rewarding

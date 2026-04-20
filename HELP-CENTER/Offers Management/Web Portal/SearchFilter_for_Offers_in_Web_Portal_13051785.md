@@ -1,9 +1,6 @@
 ---
 title: "Search/Filter for Offers in Web Portal\u200b"
-id: 13051785
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051785-search-filter-for-offers-in-web-portal
-collection: Offers Management/Web Portal
+slug: "offers-management/web-portal/searchfilter-for-offers-in-web-portal"
 ---
 
 # Search/Filter for Offers in Web Portal​

@@ -1,9 +1,6 @@
 ---
 title: "Launch Kit"
-id: 10294222
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294222-launch-kit
-collection: Resources 
+slug: "resources/launch-kit"
 ---
 
 # Launch Kit

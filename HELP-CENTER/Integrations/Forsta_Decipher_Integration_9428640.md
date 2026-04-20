@@ -1,9 +1,6 @@
 ---
 title: "Forsta (Decipher) Integration"
-id: 9428640
-state: draft
-url: None
-collection: Integrations
+slug: "integrations/forsta-decipher-integration"
 ---
 
 # Forsta (Decipher) Integration

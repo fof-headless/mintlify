@@ -1,9 +1,6 @@
 ---
 title: "Delete or Disable a Reward Campaign"
-id: 9393652
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9393652-delete-or-disable-a-reward-campaign
-collection: Campaigns/Reward Campaign Management
+slug: "campaigns/reward-campaign-management/delete-or-disable-a-reward-campaign"
 ---
 
 # Delete or Disable a Reward Campaign

@@ -1,9 +1,6 @@
 ---
 title: "Create a Flow and Add Trigger Rewards"
-id: 9414475
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9414475-create-a-flow-and-add-trigger-rewards
-collection: Integrations/Salesforce
+slug: "integrations/salesforce/create-a-flow-and-add-trigger-rewards"
 ---
 
 # Create a Flow and Add Trigger Rewards

@@ -1,9 +1,6 @@
 ---
 title: "Cryptography and Encryption"
-id: 10293953
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293953-cryptography-and-encryption
-collection: Security&amp;Compliance
+slug: "securityampcompliance/cryptography-and-encryption"
 ---
 
 # Cryptography and Encryption

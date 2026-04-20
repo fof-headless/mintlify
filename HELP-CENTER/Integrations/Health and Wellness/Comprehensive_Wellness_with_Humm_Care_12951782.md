@@ -1,9 +1,6 @@
 ---
 title: "Comprehensive Wellness with Humm Care"
-id: 12951782
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12951782-comprehensive-wellness-with-humm-care
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/comprehensive-wellness-with-humm-care"
 ---
 
 # Comprehensive Wellness with Humm Care

@@ -1,9 +1,6 @@
 ---
 title: "How to Bookmark Plum\u2019s reward storefront for easy access Template"
-id: 10294259
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10294259-how-to-bookmark-plum-s-reward-storefront-for-easy-access-template
-collection: Resources 
+slug: "resources/how-to-bookmark-plums-reward-storefront-for-easy-access-temp"
 ---
 
 # How to Bookmark Plum’s reward storefront for easy access Template

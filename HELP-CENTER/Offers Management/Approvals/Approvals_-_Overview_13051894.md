@@ -1,9 +1,6 @@
 ---
 title: "Approvals - Overview"
-id: 13051894
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051894-approvals-overview
-collection: Offers Management/Approvals
+slug: "offers-management/approvals/approvals-overview"
 ---
 
 # Approvals - Overview

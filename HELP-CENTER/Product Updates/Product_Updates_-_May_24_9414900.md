@@ -1,9 +1,6 @@
 ---
 title: "Product Updates - May 24"
-id: 9414900
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9414900-product-updates-may-24
-collection: Product Updates
+slug: "product-updates/product-updates-may-24"
 ---
 
 # Product Updates - May 24

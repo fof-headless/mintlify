@@ -1,9 +1,6 @@
 ---
 title: "Redemption Journey for your Recipients"
-id: 11494321
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11494321-redemption-journey-for-your-recipients
-collection: Integrations/Salesforce
+slug: "integrations/salesforce/redemption-journey-for-your-recipients"
 ---
 
 # Redemption Journey for your Recipients

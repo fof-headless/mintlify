@@ -1,9 +1,6 @@
 ---
 title: "Release October - 2025"
-id: 12740976
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12740976-release-october-2025
-collection: Product Updates
+slug: "product-updates/release-october-2025"
 ---
 
 # Release October - 2025

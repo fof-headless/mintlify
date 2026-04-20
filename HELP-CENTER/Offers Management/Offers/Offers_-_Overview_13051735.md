@@ -1,9 +1,6 @@
 ---
 title: "Offers - Overview"
-id: 13051735
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051735-offers-overview
-collection: Offers Management/Offers
+slug: "offers-management/offers/offers-overview"
 ---
 
 # Offers - Overview

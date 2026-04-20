@@ -1,9 +1,6 @@
 ---
 title: "Guide to Configure End-points"
-id: 9403881
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9403881-guide-to-configure-end-points
-collection: Integrations/Darwinbox
+slug: "integrations/darwinbox/guide-to-configure-end-points"
 ---
 
 # Guide to Configure End-points

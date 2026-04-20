@@ -1,9 +1,6 @@
 ---
 title: "Email based Reward Automation"
-id: 9403738
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9403738-email-based-reward-automation
-collection: Integrations/HubSpot
+slug: "integrations/hubspot/email-based-reward-automation"
 ---
 
 # Email based Reward Automation

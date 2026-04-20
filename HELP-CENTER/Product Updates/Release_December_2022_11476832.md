@@ -1,9 +1,6 @@
 ---
 title: "Release December 2022"
-id: 11476832
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476832-release-december-2022
-collection: Product Updates
+slug: "product-updates/release-december-2022"
 ---
 
 # Release December 2022

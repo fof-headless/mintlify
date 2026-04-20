@@ -1,9 +1,6 @@
 ---
 title: "Digital Healthcare for Employees with Practo"
-id: 13221512
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13221512-digital-healthcare-for-employees-with-practo
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/digital-healthcare-for-employees-with-practo"
 ---
 
 # Digital Healthcare for Employees with Practo

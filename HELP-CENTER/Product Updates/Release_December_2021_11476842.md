@@ -1,9 +1,6 @@
 ---
 title: "Release December 2021"
-id: 11476842
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476842-release-december-2021
-collection: Product Updates
+slug: "product-updates/release-december-2021"
 ---
 
 # Release December 2021

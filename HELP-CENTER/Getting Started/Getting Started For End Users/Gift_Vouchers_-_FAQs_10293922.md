@@ -1,9 +1,6 @@
 ---
 title: "Gift Vouchers - FAQs"
-id: 10293922
-state: published
-url: https://help.plum.xoxoday.com/en/articles/10293922-gift-vouchers-faqs
-collection: Getting Started/Getting Started For End Users
+slug: "getting-started/getting-started-for-end-users/gift-vouchers-faqs"
 ---
 
 # Gift Vouchers - FAQs

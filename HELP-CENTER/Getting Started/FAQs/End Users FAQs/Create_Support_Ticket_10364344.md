@@ -1,9 +1,6 @@
 ---
 title: "Create Support Ticket"
-id: 10364344
-state: draft
-url: None
-collection: Getting Started/FAQs/End Users FAQs
+slug: "getting-started/faqs/end-users-faqs/create-support-ticket"
 ---
 
 # Create Support Ticket

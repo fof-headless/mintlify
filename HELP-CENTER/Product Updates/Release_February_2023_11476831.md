@@ -1,9 +1,6 @@
 ---
 title: "Release February 2023"
-id: 11476831
-state: published
-url: https://help.plum.xoxoday.com/en/articles/11476831-release-february-2023
-collection: Product Updates
+slug: "product-updates/release-february-2023"
 ---
 
 # Release February 2023

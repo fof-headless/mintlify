@@ -1,9 +1,6 @@
 ---
 title: "Holistic Employee Wellness with YogiFi"
-id: 13221489
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13221489-holistic-employee-wellness-with-yogifi
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/holistic-employee-wellness-with-yogifi"
 ---
 
 # Holistic Employee Wellness with YogiFi

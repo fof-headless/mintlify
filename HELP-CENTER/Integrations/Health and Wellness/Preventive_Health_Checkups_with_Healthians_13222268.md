@@ -1,9 +1,6 @@
 ---
 title: "Preventive Health Checkups with Healthians"
-id: 13222268
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13222268-preventive-health-checkups-with-healthians
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/preventive-health-checkups-with-healthians"
 ---
 
 # Preventive Health Checkups with Healthians

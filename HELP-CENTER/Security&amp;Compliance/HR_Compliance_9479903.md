@@ -1,9 +1,6 @@
 ---
 title: "HR Compliance"
-id: 9479903
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9479903-hr-compliance
-collection: Security&amp;Compliance
+slug: "securityampcompliance/hr-compliance"
 ---
 
 # HR Compliance

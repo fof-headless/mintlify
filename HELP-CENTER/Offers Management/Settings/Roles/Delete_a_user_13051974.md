@@ -1,9 +1,6 @@
 ---
 title: "Delete a user\u200b"
-id: 13051974
-state: published
-url: https://help.plum.xoxoday.com/en/articles/13051974-delete-a-user
-collection: Offers Management/Settings/Roles
+slug: "offers-management/settings/roles/delete-a-user"
 ---
 
 # Delete a user​

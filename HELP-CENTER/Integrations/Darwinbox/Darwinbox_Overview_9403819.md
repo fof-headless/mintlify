@@ -1,9 +1,6 @@
 ---
 title: "Darwinbox: Overview"
-id: 9403819
-state: published
-url: https://help.plum.xoxoday.com/en/articles/9403819-darwinbox-overview
-collection: Integrations/Darwinbox
+slug: "integrations/darwinbox/darwinbox-overview"
 ---
 
 # Darwinbox: Overview

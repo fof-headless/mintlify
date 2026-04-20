@@ -1,9 +1,6 @@
 ---
 title: "Comprehensive Home Healthcare Made Easy with Portea"
-id: 12701103
-state: published
-url: https://help.plum.xoxoday.com/en/articles/12701103-comprehensive-home-healthcare-made-easy-with-portea
-collection: Integrations/Health and Wellness
+slug: "integrations/health-and-wellness/comprehensive-home-healthcare-made-easy-with-portea"
 ---
 
 # Comprehensive Home Healthcare Made Easy with Portea
