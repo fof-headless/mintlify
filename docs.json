@@ -15,7 +15,7 @@
   "navbar": {
     "primary": {
       "type": "button",
-      "label":"Book A Demo",
+      "label": "Book A Demo",
       "href": "https://www.xoxoday.com/plum/demo"
     }
   },
@@ -27,85 +27,160 @@
           {
             "group": "Get Started",
             "pages": [
-              "getting-started/overview",
-              "getting-started/signing-up",
-              "getting-started/for-end-users"
+              {
+                "group": "FAQs",
+                "pages": [
+                  {
+                    "group": "End Users FAQs",
+                    "pages": [
+                      "HELP-CENTER/Getting Started/FAQs/End Users FAQs/CancellationRefund_10293935",
+                      "HELP-CENTER/Getting Started/FAQs/End Users FAQs/Create_Support_Ticket_10364344",
+                      "HELP-CENTER/Getting Started/FAQs/End Users FAQs/Delivery_related_Issues_10293930",
+                      "HELP-CENTER/Getting Started/FAQs/End Users FAQs/Getting_started_for_End_Users_FAQs_10225703",
+                      "HELP-CENTER/Getting Started/FAQs/End Users FAQs/Gift_Box_Queries_10293927"
+                    ]
+                  },
+                  "HELP-CENTER/Getting Started/FAQs/Getting_started_for_Admins_FAQs_12381338",
+                  "HELP-CENTER/Getting Started/FAQs/Performance_and_Reliability_12411621"
+                ]
+              },
+              {
+                "group": "Getting Started For Admins",
+                "pages": [
+                  {
+                    "group": "Account Verification",
+                    "pages": [
+                      "HELP-CENTER/Getting Started/Getting Started For Admins/Account Verification/Account_Verification_Overview_9388003",
+                      "HELP-CENTER/Getting Started/Getting Started For Admins/Account Verification/Submitting_Brand_KYC_Amazon_India_and_Mastercard_9388221",
+                      "HELP-CENTER/Getting Started/Getting Started For Admins/Account Verification/Submitting_Verification_Details_9388186"
+                    ]
+                  },
+                  "HELP-CENTER/Getting Started/Getting Started For Admins/Changing_Billing_Address_During_Wallet_Recharge_12838984",
+                  "HELP-CENTER/Getting Started/Getting Started For Admins/Signing_Up_10363721",
+                  {
+                    "group": "Wallet Management",
+                    "pages": [
+                      "HELP-CENTER/Getting Started/Getting Started For Admins/Wallet Management/Funding_the_Account_10341684",
+                      "HELP-CENTER/Getting Started/Getting Started For Admins/Wallet Management/Payment_Methods_9388446",
+                      "HELP-CENTER/Getting Started/Getting Started For Admins/Wallet Management/Wallet_Management_Overview_9388267"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Getting Started For End Users",
+                "pages": [
+                  "HELP-CENTER/Getting Started/Getting Started For End Users/Gift_Vouchers_-_FAQs_10293922",
+                  {
+                    "group": "How to Redeem Rewards",
+                    "pages": [
+                      "HELP-CENTER/Getting Started/Getting Started For End Users/How to Redeem Rewards/Redeem_Reward_Points_10293897",
+                      "HELP-CENTER/Getting Started/Getting Started For End Users/How to Redeem Rewards/Reward_Code_10293891"
+                    ]
+                  },
+                  "HELP-CENTER/Getting Started/Getting Started For End Users/Signing_UpLogging_In_10226000"
+                ]
+              },
+              "HELP-CENTER/Getting Started/Overview_10299963"
             ]
           },
           {
             "group": "Campaigns",
             "pages": [
-              "campaigns/overview",
-              "campaigns/reward-link-campaign",
-              "campaigns/reward-code-campaign",
-              "campaigns/manage-campaigns"
+              "HELP-CENTER/Campaigns/Campaigns_Overview_9393473",
+              "HELP-CENTER/Campaigns/Create_a_Reward_Code_Campaign_10225615",
+              "HELP-CENTER/Campaigns/Create_a_Reward_Link_Campaign_9393611",
+              "HELP-CENTER/Campaigns/Duplicate_or_Disable_a_campaign_11948561",
+              {
+                "group": "FAQs",
+                "pages": [
+                  "HELP-CENTER/Campaigns/FAQs/Campaigns_FAQs_12391388",
+                  "HELP-CENTER/Campaigns/FAQs/Customize_Reward_Communication_12391135"
+                ]
+              },
+              {
+                "group": "Reward Campaign Management",
+                "pages": [
+                  "HELP-CENTER/Campaigns/Reward Campaign Management/Delete_or_Disable_a_Reward_Campaign_9393652",
+                  "HELP-CENTER/Campaigns/Reward Campaign Management/Edit_a_Reward_Campaign_9393648"
+                ]
+              }
             ]
           },
           {
             "group": "Send Awards",
             "pages": [
               {
-                "group": "Overview",
-                "expanded": true,
+                "group": "FAQs",
                 "pages": [
-                  "reward-modes-and-types-overview",
-                  "comparison-guide"
-                ]
-              },
-              {
-                "group": "Reward Code",
-                "pages": [
-                  "reward-code-overview",
-                  "reward-code-customize-reward-communication",
-                  "send-reward-code-individually",
-                  "send-reward-code-bulk-upload"
-                ]
-              },
-              {
-                "group": "Reward Links",
-                "pages": [
-                  "reward-link-overview",
-                  "reward-link-customize-reward-communication",
-                  "send-reward-links-to-self",
-                  "send-reward-links-bulk-upload",
-                  "send-reward-links-send-individually"
-                ]
-              },
-              {
-                "group": "Reward Points",
-                "pages": [
-                  "reward-points-overview",
-                  "send-reward-points-send-individually",
-                  "send-reward-points-bulk-upload",
-                  "xoxo-reward-points"
+                  "HELP-CENTER/Send Rewards/FAQs/Reward_Code_FAQs_12410542",
+                  "HELP-CENTER/Send Rewards/FAQs/Reward_Points_FAQs_12423091",
+                  "HELP-CENTER/Send Rewards/FAQs/Send_Gift_Cards_FAQs_12390228"
                 ]
               },
               {
                 "group": "Gift Cards",
                 "pages": [
-                  "sending-gift-cards",
-                  "gift-cards-customize-reward-communication"
+                  "HELP-CENTER/Send Rewards/Gift Cards/Gift_Cards_-_Customize_Reward_Communication_9393402",
+                  "HELP-CENTER/Send Rewards/Gift Cards/Sending_Gift_Cards_to_recipients_9393377"
                 ]
-              }
+              },
+              {
+                "group": "Reward Code",
+                "pages": [
+                  "HELP-CENTER/Send Rewards/Reward Code/Reward_Code_-_Customize_Reward_Communication_9393217",
+                  "HELP-CENTER/Send Rewards/Reward Code/Reward_Code_Overview_9389878",
+                  "HELP-CENTER/Send Rewards/Reward Code/Send_Reward_Code_Individually_9393227",
+                  "HELP-CENTER/Send Rewards/Reward Code/Send_Reward_code_Bulk_Upload_9393278"
+                ]
+              },
+              {
+                "group": "Reward Links",
+                "pages": [
+                  "HELP-CENTER/Send Rewards/Reward Links/Reward_Link_-_Customize_Reward_Communication_9388891",
+                  "HELP-CENTER/Send Rewards/Reward Links/Reward_Link_-_Overview_10341646",
+                  "HELP-CENTER/Send Rewards/Reward Links/Send_Reward_Links_Bulk_Upload_9388956",
+                  "HELP-CENTER/Send Rewards/Reward Links/Send_Reward_Links_Send_Individually_9389038",
+                  "HELP-CENTER/Send Rewards/Reward Links/Send_Reward_Links_to_Self_9388906"
+                ]
+              },
+              {
+                "group": "Reward Mode and Types",
+                "pages": [
+                  "HELP-CENTER/Send Rewards/Reward Mode and Types/Comparison_of_when_to_use_what_9388650",
+                  "HELP-CENTER/Send Rewards/Reward Mode and Types/Reward_Modes__Types_-_Overview_9388460"
+                ]
+              },
+              {
+                "group": "Reward Points",
+                "pages": [
+                  "HELP-CENTER/Send Rewards/Reward Points/Reward_Points_Overview_9393332",
+                  "HELP-CENTER/Send Rewards/Reward Points/Send_Reward_Points_Bulk_Upload_9393362",
+                  "HELP-CENTER/Send Rewards/Reward Points/Send_Reward_Points_Send_Individually_9393339",
+                  "HELP-CENTER/Send Rewards/Reward Points/Xoxo_Reward_Points_10341652"
+                ]
+              },
+              "HELP-CENTER/Send Rewards/SMS_and_WhatsApp_Message_Pricing_12809401"
             ]
           },
           {
             "group": "Account Settings",
             "pages": [
+              "HELP-CENTER/Account Settings/Account_Management_FAQs_12391878",
               {
-                "group": "Storefront: A Global Reward Marketplace",
+                "group": "Branding Email Domain Authentication",
                 "pages": [
-                  "storefront-a-global-reward-marketplace-overview",
-                  "storefront-branding-customization"
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Email_Domain_Authentication_Overview_9396593",
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Email_Whitelisting_9398552",
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Step_by_step_guide_to_Authenticate_Your_Domain_9396789",
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Troubleshoot_Domain_Authentication_9398584"
                 ]
               },
               {
-                "group": "Branding: Email Domain Authentication",
+                "group": "Storefront A Global Reward Marketplace",
                 "pages": [
-                  "email-domain-authentication-overview",
-                  "step-by-step-guide-to-authenticate-your-domain",
-                  "email-whitelisting",
-                  "troubleshoot-domain-authentication"
+                  "HELP-CENTER/Account Settings/Storefront A Global Reward Marketplace/Storefront_A_Global_Reward_Marketplace_-_Overview_9395587",
+                  "HELP-CENTER/Account Settings/Storefront A Global Reward Marketplace/Storefront_Branding_Customization_9395964"
                 ]
               }
             ]
@@ -113,63 +188,400 @@
           {
             "group": "Account Administration",
             "pages": [
-              "account/user-management",
-              "account/reporting",
-              "account/payments-wallet"
+              "HELP-CENTER/Account Administration/Account_Management_FAQs_12423061",
+              {
+                "group": "Reporting",
+                "pages": [
+                  "HELP-CENTER/Account Administration/Reporting/FAQs_9395181",
+                  "HELP-CENTER/Account Administration/Reporting/Payments_9395148",
+                  "HELP-CENTER/Account Administration/Reporting/Plum_Gift_Cards_API_Report_9394878",
+                  "HELP-CENTER/Account Administration/Reporting/Reporting_FAQs_12423821",
+                  "HELP-CENTER/Account Administration/Reporting/Reporting_Overview_9394649",
+                  "HELP-CENTER/Account Administration/Reporting/Reward_Code_Report_9394999",
+                  "HELP-CENTER/Account Administration/Reporting/Reward_Link_Report_9395118",
+                  "HELP-CENTER/Account Administration/Reporting/Reward_Points_Reports_9395141"
+                ]
+              },
+              {
+                "group": "User Management",
+                "pages": [
+                  "HELP-CENTER/Account Administration/User Management/Add_Admin_User_9393966",
+                  "HELP-CENTER/Account Administration/User Management/Managing_Threshold_9394099",
+                  "HELP-CENTER/Account Administration/User Management/Removing_an_Admin_User_9394337",
+                  "HELP-CENTER/Account Administration/User Management/Switching_Account_9394352",
+                  "HELP-CENTER/Account Administration/User Management/Updating_Profile__Password_9394545",
+                  "HELP-CENTER/Account Administration/User Management/User_Management_9393656"
+                ]
+              }
             ]
           },
           {
             "group": "Integrations",
             "pages": [
-              "integrations/overview",
-              "integrations/hubspot",
-              "integrations/salesforce",
-              "integrations/zoho-crm",
-              "integrations/zapier",
-              "integrations/surveymonkey-qualtrics",
-              "integrations/other-integrations"
+              {
+                "group": "ActiveCampaign",
+                "pages": [
+                  "HELP-CENTER/Integrations/ActiveCampaign/ActiveCampaign_Overview_9398678",
+                  "HELP-CENTER/Integrations/ActiveCampaign/Creating_Automation_9398733"
+                ]
+              },
+              "HELP-CENTER/Integrations/Connect_Plum_to_thousands_of_apps_using_Zapier_10225676",
+              {
+                "group": "Darwinbox",
+                "pages": [
+                  "HELP-CENTER/Integrations/Darwinbox/Darwinbox_Overview_9403819",
+                  "HELP-CENTER/Integrations/Darwinbox/Guide_to_Configure_End-points_9403881"
+                ]
+              },
+              "HELP-CENTER/Integrations/Forsta_Decipher_Integration_9428640",
+              {
+                "group": "Health and Wellness",
+                "pages": [
+                  "HELP-CENTER/Integrations/Health and Wellness/Complete_Wellness_with_Fitterfly_12951805",
+                  "HELP-CENTER/Integrations/Health and Wellness/Comprehensive_Flexibility__Mobility_Wellness_with_STRETCHIT_14013207",
+                  "HELP-CENTER/Integrations/Health and Wellness/Comprehensive_Flexibility__Mobility_Wellness_with_STRETCHIT_14013225",
+                  "HELP-CENTER/Integrations/Health and Wellness/Comprehensive_Home_Healthcare_Made_Easy_with_Portea_12701103",
+                  "HELP-CENTER/Integrations/Health and Wellness/Comprehensive_Wellness_with_HealthiFy_13569119",
+                  "HELP-CENTER/Integrations/Health and Wellness/Comprehensive_Wellness_with_Humm_Care_12951782",
+                  "HELP-CENTER/Integrations/Health and Wellness/Comprehensive_Wellness_with_Unlockfit_13568910",
+                  "HELP-CENTER/Integrations/Health and Wellness/Dental_Care_with_Clove_Dental_13568883",
+                  "HELP-CENTER/Integrations/Health and Wellness/Digital_Healthcare_for_Employees_with_Practo_13221512",
+                  "HELP-CENTER/Integrations/Health and Wellness/Employee_Wellness_Sessions_with_1to1_help_13221471",
+                  "HELP-CENTER/Integrations/Health and Wellness/Employee_Wellness_Support_with_Samvedna_Care_12958092",
+                  "HELP-CENTER/Integrations/Health and Wellness/Empower_Employee_Mental_Wellness_with_Your_DOST_13568950",
+                  "HELP-CENTER/Integrations/Health and Wellness/Empower_Employee_Mental_Wellness_with_Your_DOST_14013804",
+                  "HELP-CENTER/Integrations/Health and Wellness/Empower_Employee_Wellbeing_with_TruWorth_Wellness_13222277",
+                  "HELP-CENTER/Integrations/Health and Wellness/Empower_Womens_Wellness_Journeys_with_Newmi_Care_12951813",
+                  "HELP-CENTER/Integrations/Health and Wellness/Fast_Diagnostic_Testing_with_Orange_Health_14013780",
+                  "HELP-CENTER/Integrations/Health and Wellness/Holistic_Employee_Wellness_with_YogiFi_13221489",
+                  "HELP-CENTER/Integrations/Health and Wellness/Holistic_Fitness__Wellness_with_Cultfit_13568955",
+                  "HELP-CENTER/Integrations/Health and Wellness/Integrated_Health__Wellness_Solutions_with_MediBuddy_13568938",
+                  "HELP-CENTER/Integrations/Health and Wellness/Master_O_14013738",
+                  "HELP-CENTER/Integrations/Health and Wellness/Personalized_Nutrition_and_Weightloss_with_Fitelo_12701094",
+                  "HELP-CENTER/Integrations/Health and Wellness/Preventive_Health_Checkups_with_Healthians_13222268",
+                  "HELP-CENTER/Integrations/Health and Wellness/Preventive_Health_Checkups_with_Thyrocare_14013797",
+                  "HELP-CENTER/Integrations/Health and Wellness/Seamless_OPD_Coverage_for_Employees_with_OPDSure_12958082",
+                  "HELP-CENTER/Integrations/Health and Wellness/Unlock_Employee_Wellness_with_Fitpass_12700865",
+                  "HELP-CENTER/Integrations/Health and Wellness/Wellbeing_Reimagined_with_Fitterfly_13568926"
+                ]
+              },
+              {
+                "group": "HubSpot",
+                "pages": [
+                  "HELP-CENTER/Integrations/HubSpot/1-Many_Link_for_Xoxolinks_Reward_Automation_10225649",
+                  "HELP-CENTER/Integrations/HubSpot/Email_based_Reward_Automation_9403738",
+                  "HELP-CENTER/Integrations/HubSpot/HubSpot-Overview_9398863",
+                  "HELP-CENTER/Integrations/HubSpot/Report_Dashboard_in_HubSpot_9403757",
+                  "HELP-CENTER/Integrations/HubSpot/Send_1-1_reward_via_Xoxoday_Widget_9398889",
+                  "HELP-CENTER/Integrations/HubSpot/Workflow_based_Reward_Automation_11483885"
+                ]
+              },
+              "HELP-CENTER/Integrations/Integration_FAQs_12391679",
+              "HELP-CENTER/Integrations/Integration_Overview_9398629",
+              "HELP-CENTER/Integrations/Integrations_Report_10345895",
+              "HELP-CENTER/Integrations/Other_Integrations_9428631",
+              {
+                "group": "Qualtrics",
+                "pages": [
+                  "HELP-CENTER/Integrations/Qualtrics/Anonymous_Survey_Rewarding_9405116",
+                  "HELP-CENTER/Integrations/Qualtrics/Public_Survey_Rewarding_9404891",
+                  "HELP-CENTER/Integrations/Qualtrics/Qualtrics_Overview_9404769",
+                  "HELP-CENTER/Integrations/Qualtrics/Using_Qualtrics_Workflow_Extension_to_Send_Rewards_9404813"
+                ]
+              },
+              {
+                "group": "SAP Successfactors",
+                "pages": [
+                  "HELP-CENTER/Integrations/SAP Successfactors/SAP_Client_Registration_with_Xoxoday_for_Stores_Redemption_9420431",
+                  "HELP-CENTER/Integrations/SAP Successfactors/SAP_Successfactor_Overview_9419739"
+                ]
+              },
+              {
+                "group": "Salesforce",
+                "pages": [
+                  "HELP-CENTER/Integrations/Salesforce/Create_a_Flow_and_Add_Trigger_Rewards_9414475",
+                  "HELP-CENTER/Integrations/Salesforce/Getting_Started_-_Xoxoday_Plum_and_Salesforce_Integration_9413632",
+                  "HELP-CENTER/Integrations/Salesforce/Redemption_Journey_for_your_Recipients_11494321",
+                  "HELP-CENTER/Integrations/Salesforce/Salesforce_Overview_9412953",
+                  "HELP-CENTER/Integrations/Salesforce/Send_1-1_reward_9414453",
+                  "HELP-CENTER/Integrations/Salesforce/Setting_up_Salesforce_Integration_9414377"
+                ]
+              },
+              {
+                "group": "Salesforce Loyalty Cloud",
+                "pages": [
+                  "HELP-CENTER/Integrations/Salesforce Loyalty Cloud/Salesforce_Loyalty_Cloud_10660578",
+                  "HELP-CENTER/Integrations/Salesforce Loyalty Cloud/Salesforce_Loyalty_Onboarding_Guide_for_Xoxoday_Plum_10660582"
+                ]
+              },
+              {
+                "group": "SurveyMonkey",
+                "pages": [
+                  "HELP-CENTER/Integrations/SurveyMonkey/Anonymous_Survey_Automation_9404237",
+                  "HELP-CENTER/Integrations/SurveyMonkey/Public_Survey_Automation_9404150",
+                  "HELP-CENTER/Integrations/SurveyMonkey/SurveyMonkey_Overview_9403976"
+                ]
+              },
+              "HELP-CENTER/Integrations/Survey_Incentive_Management_with_MRBuddies_12700856",
+              {
+                "group": "Typeform",
+                "pages": [
+                  "HELP-CENTER/Integrations/Typeform/Typeform_9419392"
+                ]
+              },
+              "HELP-CENTER/Integrations/Zapier__Plum_9429337",
+              {
+                "group": "Zoho CRM",
+                "pages": [
+                  "HELP-CENTER/Integrations/Zoho CRM/Automation_Workflow_Rules_9423153",
+                  "HELP-CENTER/Integrations/Zoho CRM/Send_1-1_rewards_9423106",
+                  "HELP-CENTER/Integrations/Zoho CRM/Zoho_CRM_Overview_9423082"
+                ]
+              },
+              "HELP-CENTER/Integrations/Zoho_People_9428546"
             ]
           },
           {
             "group": "Plum Walkthrough Videos",
             "pages": [
-              "video-directory"
+              "HELP-CENTER/Product Walkthrough Videos/Plum_Product_Videos_11153103"
             ]
           },
           {
             "group": "Security & Compliance",
             "pages": [
-              "security/overview",
-              "security/data-privacy",
-              "security/certifications"
+              "HELP-CENTER/Security&amp;Compliance/AdminBusiness_9481232",
+              "HELP-CENTER/Security&amp;Compliance/Application_Dev_and_Security_10294152",
+              {
+                "group": "Certifications and Compliance",
+                "pages": [
+                  "HELP-CENTER/Security&amp;Compliance/Certifications and Compliance/DPDP_Act_14321928",
+                  "HELP-CENTER/Security&amp;Compliance/Certifications and Compliance/Others-Documents_9481234"
+                ]
+              },
+              "HELP-CENTER/Security&amp;Compliance/Cloud_Security_9453574",
+              "HELP-CENTER/Security&amp;Compliance/Cloud_Security_Alliance_11495847",
+              "HELP-CENTER/Security&amp;Compliance/Cloud_Security_Alliance_9481222",
+              "HELP-CENTER/Security&amp;Compliance/Cryptography_and_Encryption_10293953",
+              "HELP-CENTER/Security&amp;Compliance/Data_Management_9453714",
+              "HELP-CENTER/Security&amp;Compliance/Data_Security_9481228",
+              {
+                "group": "FAQs",
+                "pages": [
+                  "HELP-CENTER/Security&amp;Compliance/FAQs/Privacy_and_Security_12389512"
+                ]
+              },
+              "HELP-CENTER/Security&amp;Compliance/Finance_Compliance_9481236",
+              "HELP-CENTER/Security&amp;Compliance/Governance_Risk__Data_Compliance_10293955",
+              "HELP-CENTER/Security&amp;Compliance/HR_Compliance_9479903",
+              "HELP-CENTER/Security&amp;Compliance/Identity_and_Access_Management_9479906",
+              "HELP-CENTER/Security&amp;Compliance/Information_Security_9481231",
+              "HELP-CENTER/Security&amp;Compliance/Others_9481225",
+              "HELP-CENTER/Security&amp;Compliance/Policies__Procedures_9454927",
+              "HELP-CENTER/Security&amp;Compliance/Privacy_Compliance_10294163",
+              "HELP-CENTER/Security&amp;Compliance/Security_Operations_9453677",
+              "HELP-CENTER/Security&amp;Compliance/Security_Operations__Technical_Capabilities_and_Support_9453706",
+              "HELP-CENTER/Security&amp;Compliance/Solution_Development_9479917",
+              "HELP-CENTER/Security&amp;Compliance/Tax_Compliance_10294166",
+              "HELP-CENTER/Security&amp;Compliance/Training_and_Awareness_9479968",
+              "HELP-CENTER/Security&amp;Compliance/Vulnerability_and_Threat_Management_9479971"
             ]
           },
           {
             "group": "Prepaid Cards",
-            "pages": []
+            "pages": [
+              "HELP-CENTER/Prepaid Card/Virtual_PayPal_International_9439647",
+              "HELP-CENTER/Prepaid Card/Virtual_Visa_Card_9446874"
+            ]
           },
           {
             "group": "Product Updates",
-            "pages": []
+            "pages": [
+              "HELP-CENTER/Product Updates/Product_Updates_-_May_24_9414900",
+              "HELP-CENTER/Product Updates/Release_-_December_2025_13271374",
+              "HELP-CENTER/Product Updates/Release_-_September_2025_12740997",
+              "HELP-CENTER/Product Updates/Release_April_2020_10294280",
+              "HELP-CENTER/Product Updates/Release_April_2023_11476829",
+              "HELP-CENTER/Product Updates/Release_April_2024_10299724",
+              "HELP-CENTER/Product Updates/Release_August_2020_10294330",
+              "HELP-CENTER/Product Updates/Release_August_2023_11476813",
+              "HELP-CENTER/Product Updates/Release_August_2025_12741013",
+              "HELP-CENTER/Product Updates/Release_December_2020_11476862",
+              "HELP-CENTER/Product Updates/Release_December_2021_11476842",
+              "HELP-CENTER/Product Updates/Release_December_2022_11476832",
+              "HELP-CENTER/Product Updates/Release_December_2024_11476805",
+              "HELP-CENTER/Product Updates/Release_Feb_-_2026_11476826",
+              "HELP-CENTER/Product Updates/Release_Feb_2025_11476794",
+              "HELP-CENTER/Product Updates/Release_February_2022_11476841",
+              "HELP-CENTER/Product Updates/Release_February_2023_11476831",
+              "HELP-CENTER/Product Updates/Release_February_2024_10299726",
+              "HELP-CENTER/Product Updates/Release_January_2025_11476802",
+              "HELP-CENTER/Product Updates/Release_July_2021_11476855",
+              "HELP-CENTER/Product Updates/Release_July_2022_11476836",
+              "HELP-CENTER/Product Updates/Release_July_2024_10299704",
+              "HELP-CENTER/Product Updates/Release_July_2025_11935422",
+              "HELP-CENTER/Product Updates/Release_June_2020_10294314",
+              "HELP-CENTER/Product Updates/Release_June_2023_11476816",
+              "HELP-CENTER/Product Updates/Release_June_2024_10299711",
+              "HELP-CENTER/Product Updates/Release_June_2025_11835953",
+              "HELP-CENTER/Product Updates/Release_March_2020_10294299",
+              "HELP-CENTER/Product Updates/Release_March_2021_11476859",
+              "HELP-CENTER/Product Updates/Release_March_2022_11476839",
+              "HELP-CENTER/Product Updates/Release_March_2025_11401651",
+              "HELP-CENTER/Product Updates/Release_May_2020_10294305",
+              "HELP-CENTER/Product Updates/Release_May_2021_11476856",
+              "HELP-CENTER/Product Updates/Release_May_2022_11476837",
+              "HELP-CENTER/Product Updates/Release_May_2024_10299714",
+              "HELP-CENTER/Product Updates/Release_May_2025_11401655",
+              "HELP-CENTER/Product Updates/Release_November_2021_11476847",
+              "HELP-CENTER/Product Updates/Release_November_2025_13271392",
+              "HELP-CENTER/Product Updates/Release_OctoberNovember_2024_10299702",
+              "HELP-CENTER/Product Updates/Release_October_-_2025_12740976",
+              "HELP-CENTER/Product Updates/Release_October_2021_11476849",
+              "HELP-CENTER/Product Updates/Release_October_2022_11476833",
+              "HELP-CENTER/Product Updates/Release_October_2023_11476807",
+              "HELP-CENTER/Product Updates/Release_September_2020_10294378",
+              "HELP-CENTER/Product Updates/Release_September_2021_11476853",
+              "HELP-CENTER/Product Updates/Release_September_2022_11476835",
+              "HELP-CENTER/Product Updates/Release_September_2023_11476810"
+            ]
           },
           {
             "group": "Resources",
-            "pages": []
+            "pages": [
+              "HELP-CENTER/Resources/How_to_Bookmark_Plums_reward_storefront_for_easy_access_Temp_10294259",
+              "HELP-CENTER/Resources/How_to_Redeem_the_Rewards_on_Plums_Reward_Storefront_10294266",
+              "HELP-CENTER/Resources/How_to_Sign_up_on_Plums_reward_storefront_Template_10294257",
+              "HELP-CENTER/Resources/Introduction_to_Plum_Templates_10294253",
+              "HELP-CENTER/Resources/Launch_Kit_10294222",
+              "HELP-CENTER/Resources/Pre-Launch_Template_10294249"
+            ]
           },
           {
             "group": "Product Roadmap - 2026",
-            "pages": []
+            "pages": [
+              "HELP-CENTER/Product Roadmap - 2026/Plum_Product_Roadmap_-_2026_11512901"
+            ]
           },
           {
             "group": "Offers Management",
-            "pages": []
-          },
-          {
-            "group": "FAQs",
             "pages": [
-              "faqs/campaigns",
-              "faqs/integrations",
-              "faqs/account-management"
+              {
+                "group": "Approvals",
+                "pages": [
+                  "HELP-CENTER/Offers Management/Approvals/Approvals_-_Overview_13051894",
+                  "HELP-CENTER/Offers Management/Approvals/Managing_Approvals_13051900"
+                ]
+              },
+              "HELP-CENTER/Offers Management/Dashboard_13051715",
+              {
+                "group": "FAQ&#39;s - Offer Management",
+                "pages": [
+                  "HELP-CENTER/Offers Management/FAQ&#39;s - Offer Management/FAQs_-_Offer_Management_for_Merchants_13068303",
+                  "HELP-CENTER/Offers Management/FAQ&#39;s - Offer Management/Offer_Management_for_Admins_-_FAQs_13068230",
+                  "HELP-CENTER/Offers Management/FAQ&#39;s - Offer Management/Offer_Management_for_Customers_-_FAQs_13068349"
+                ]
+              },
+              "HELP-CENTER/Offers Management/History_13051861",
+              "HELP-CENTER/Offers Management/Logging_in_13051707",
+              "HELP-CENTER/Offers Management/Merchants_13051720",
+              {
+                "group": "Offer Management for Merchants",
+                "pages": [
+                  "HELP-CENTER/Offers Management/Offer Management for Merchants/Creating_and_Managing_Offers_13052110",
+                  "HELP-CENTER/Offers Management/Offer Management for Merchants/Customer_Module_13052123",
+                  "HELP-CENTER/Offers Management/Offer Management for Merchants/History_Module_13052151",
+                  "HELP-CENTER/Offers Management/Offer Management for Merchants/Offer_Management_for_Merchants_13052079",
+                  "HELP-CENTER/Offers Management/Offer Management for Merchants/Password_13052522",
+                  {
+                    "group": "Settings",
+                    "pages": [
+                      "HELP-CENTER/Offers Management/Offer Management for Merchants/Settings/Account_Settings_13052508",
+                      "HELP-CENTER/Offers Management/Offer Management for Merchants/Settings/Settings_13052214",
+                      "HELP-CENTER/Offers Management/Offer Management for Merchants/Settings/Subscription_13052517"
+                    ]
+                  },
+                  "HELP-CENTER/Offers Management/Offer Management for Merchants/Stores_Module_13052134",
+                  "HELP-CENTER/Offers Management/Offer Management for Merchants/Viewing_Reports_13052176"
+                ]
+              },
+              {
+                "group": "Offer Management for customers",
+                "pages": [
+                  "HELP-CENTER/Offers Management/Offer Management for customers/Dashboard_Overview_13052536",
+                  "HELP-CENTER/Offers Management/Offer Management for customers/Listing_of_Offers_13052554",
+                  "HELP-CENTER/Offers Management/Offer Management for customers/Offer_Management_for_Customers_-_Logging_In_13052531",
+                  "HELP-CENTER/Offers Management/Offer Management for customers/Personalized_and_Trending_Offers_13052565",
+                  "HELP-CENTER/Offers Management/Offer Management for customers/Redemption__Validation_13052574"
+                ]
+              },
+              "HELP-CENTER/Offers Management/Offer_Management_-_Product_Tour_Videos_13068142",
+              {
+                "group": "Offers",
+                "pages": [
+                  "HELP-CENTER/Offers Management/Offers/Create_an_offer_13051742",
+                  "HELP-CENTER/Offers Management/Offers/Offers_-_Overview_13051735",
+                  "HELP-CENTER/Offers Management/Offers/Search_and_Filter_Offers_13051757"
+                ]
+              },
+              "HELP-CENTER/Offers Management/Password_13051913",
+              {
+                "group": "Reports",
+                "pages": [
+                  "HELP-CENTER/Offers Management/Reports/Reports_Overview_13051870",
+                  "HELP-CENTER/Offers Management/Reports/Viewing_Reports__Insights_13051877"
+                ]
+              },
+              {
+                "group": "Settings",
+                "pages": [
+                  {
+                    "group": "Roles",
+                    "pages": [
+                      "HELP-CENTER/Offers Management/Settings/Roles/Activate_a_deactivated_user_13051983",
+                      "HELP-CENTER/Offers Management/Settings/Roles/Add_a_new_user_13051948",
+                      "HELP-CENTER/Offers Management/Settings/Roles/Deactivate_existing_user_13051965",
+                      "HELP-CENTER/Offers Management/Settings/Roles/Delete_a_user_13051974",
+                      "HELP-CENTER/Offers Management/Settings/Roles/Edit_a_User_13051993",
+                      "HELP-CENTER/Offers Management/Settings/Roles/Roles_Landing_Page_13051939",
+                      "HELP-CENTER/Offers Management/Settings/Roles/Viewing_User_Roles_and_Access_Permissions_13051956"
+                    ]
+                  },
+                  "HELP-CENTER/Offers Management/Settings/Settings_-_Overview_13051925",
+                  {
+                    "group": "User Feedback",
+                    "pages": [
+                      "HELP-CENTER/Offers Management/Settings/User Feedback/Add_new_user_feedback_13052018",
+                      "HELP-CENTER/Offers Management/Settings/User Feedback/Edit_or_Delete_User_Feedback_13052026",
+                      "HELP-CENTER/Offers Management/Settings/User Feedback/User_Feedback_-_Overview_13052001"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Web Portal",
+                "pages": [
+                  "HELP-CENTER/Offers Management/Web Portal/Add_Offers_13051807",
+                  "HELP-CENTER/Offers Management/Web Portal/Add_category_or_sub-category_13051794",
+                  {
+                    "group": "Brand Setting",
+                    "pages": [
+                      "HELP-CENTER/Offers Management/Web Portal/Brand Setting/Brand_Management_13051847",
+                      "HELP-CENTER/Offers Management/Web Portal/Brand Setting/Brand_Search_13051850",
+                      "HELP-CENTER/Offers Management/Web Portal/Brand Setting/Brand_Setting_13051836"
+                    ]
+                  },
+                  "HELP-CENTER/Offers Management/Web Portal/Categories_and_sub-categories_of_the_web_portals_13051783",
+                  "HELP-CENTER/Offers Management/Web Portal/Delete_offer_from_the_selected_web_portal_13051825",
+                  "HELP-CENTER/Offers Management/Web Portal/Edit_a_category_or_sub-category_13051802",
+                  "HELP-CENTER/Offers Management/Web Portal/Publish_or_Unpublish_offers_in_the_selected_web_portal_13051817",
+                  "HELP-CENTER/Offers Management/Web Portal/SearchFilter_for_Offers_in_Web_Portal_13051785",
+                  "HELP-CENTER/Offers Management/Web Portal/Track_the_offers_of_the_selected_web_portal_13051815",
+                  "HELP-CENTER/Offers Management/Web Portal/View_offer_information_13051809",
+                  "HELP-CENTER/Offers Management/Web Portal/Web_Portal_13051774",
+                  "HELP-CENTER/Offers Management/Web Portal/Web_Portals_Management_13051780"
+                ]
+              }
             ]
           }
         ]
