@@ -27,18 +27,18 @@
           {
             "group": "Get Started",
             "pages": [
-              "getting-started/overview",
-              "getting-started/signing-up",
-              "getting-started/for-end-users"
+              "HELP-CENTER/Getting Started/Overview_10299963",
+              "HELP-CENTER/Getting Started/Getting Started For Admins/Signing_Up_10363721",
+              "HELP-CENTER/Getting Started/Getting Started For End Users/Signing_UpLogging_In_10226000"
             ]
           },
           {
             "group": "Campaigns",
             "pages": [
-              "campaigns/overview",
-              "campaigns/reward-link-campaign",
-              "campaigns/reward-code-campaign",
-              "campaigns/manage-campaigns"
+              "HELP-CENTER/Campaigns/Campaigns_Overview_9393473",
+              "HELP-CENTER/Campaigns/Create_a_Reward_Link_Campaign_9393611",
+              "HELP-CENTER/Campaigns/Create_a_Reward_Code_Campaign_10225615",
+              "HELP-CENTER/Campaigns/Duplicate_or_Disable_a_campaign_11948561"
             ]
           },
           {
@@ -48,43 +48,43 @@
                 "group": "Overview",
                 "expanded": true,
                 "pages": [
-                  "reward-modes-and-types-overview",
-                  "comparison-guide"
+                  "HELP-CENTER/Send Rewards/Reward Mode and Types/Reward_Modes__Types_-_Overview_9388460",
+                  "HELP-CENTER/Send Rewards/Reward Mode and Types/Comparison_of_when_to_use_what_9388650"
                 ]
               },
               {
                 "group": "Reward Code",
                 "pages": [
-                  "reward-code-overview",
-                  "reward-code-customize-reward-communication",
-                  "send-reward-code-individually",
-                  "send-reward-code-bulk-upload"
+                  "HELP-CENTER/Send Rewards/Reward Code/Reward_Code_Overview_9389878",
+                  "HELP-CENTER/Send Rewards/Reward Code/Reward_Code_-_Customize_Reward_Communication_9393217",
+                  "HELP-CENTER/Send Rewards/Reward Code/Send_Reward_Code_Individually_9393227",
+                  "HELP-CENTER/Send Rewards/Reward Code/Send_Reward_code_Bulk_Upload_9393278"
                 ]
               },
               {
                 "group": "Reward Links",
                 "pages": [
-                  "reward-link-overview",
-                  "reward-link-customize-reward-communication",
-                  "send-reward-links-to-self",
-                  "send-reward-links-bulk-upload",
-                  "send-reward-links-send-individually"
+                  "HELP-CENTER/Send Rewards/Reward Links/Reward_Link_-_Overview_10341646",
+                  "HELP-CENTER/Send Rewards/Reward Links/Reward_Link_-_Customize_Reward_Communication_9388891",
+                  "HELP-CENTER/Send Rewards/Reward Links/Send_Reward_Links_to_Self_9388906",
+                  "HELP-CENTER/Send Rewards/Reward Links/Send_Reward_Links_Bulk_Upload_9388956",
+                  "HELP-CENTER/Send Rewards/Reward Links/Send_Reward_Links_Send_Individually_9389038"
                 ]
               },
               {
                 "group": "Reward Points",
                 "pages": [
-                  "reward-points-overview",
-                  "send-reward-points-send-individually",
-                  "send-reward-points-bulk-upload",
-                  "xoxo-reward-points"
+                  "HELP-CENTER/Send Rewards/Reward Points/Reward_Points_Overview_9393332",
+                  "HELP-CENTER/Send Rewards/Reward Points/Send_Reward_Points_Send_Individually_9393339",
+                  "HELP-CENTER/Send Rewards/Reward Points/Send_Reward_Points_Bulk_Upload_9393362",
+                  "HELP-CENTER/Send Rewards/Reward Points/Xoxo_Reward_Points_10341652"
                 ]
               },
               {
                 "group": "Gift Cards",
                 "pages": [
-                  "sending-gift-cards",
-                  "gift-cards-customize-reward-communication"
+                  "HELP-CENTER/Send Rewards/Gift Cards/Sending_Gift_Cards_to_recipients_9393377",
+                  "HELP-CENTER/Send Rewards/Gift Cards/Gift_Cards_-_Customize_Reward_Communication_9393402"
                 ]
               }
             ]
@@ -95,17 +95,17 @@
               {
                 "group": "Storefront: A Global Reward Marketplace",
                 "pages": [
-                  "storefront-a-global-reward-marketplace-overview",
-                  "storefront-branding-customization"
+                  "HELP-CENTER/Account Settings/Storefront A Global Reward Marketplace/Storefront_A_Global_Reward_Marketplace_-_Overview_9395587",
+                  "HELP-CENTER/Account Settings/Storefront A Global Reward Marketplace/Storefront_Branding_Customization_9395964"
                 ]
               },
               {
                 "group": "Branding: Email Domain Authentication",
                 "pages": [
-                  "email-domain-authentication-overview",
-                  "step-by-step-guide-to-authenticate-your-domain",
-                  "email-whitelisting",
-                  "troubleshoot-domain-authentication"
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Email_Domain_Authentication_Overview_9396593",
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Step_by_step_guide_to_Authenticate_Your_Domain_9396789",
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Email_Whitelisting_9398552",
+                  "HELP-CENTER/Account Settings/Branding Email Domain Authentication/Troubleshoot_Domain_Authentication_9398584"
                 ]
               }
             ]
@@ -113,35 +113,35 @@
           {
             "group": "Account Administration",
             "pages": [
-              "account/user-management",
-              "account/reporting",
-              "account/payments-wallet"
+              "HELP-CENTER/Account Administration/User Management/User_Management_9393656",
+              "HELP-CENTER/Account Administration/Reporting/Reporting_Overview_9394649",
+              "HELP-CENTER/Account Administration/Reporting/Payments_9395148"
             ]
           },
           {
             "group": "Integrations",
             "pages": [
-              "integrations/overview",
-              "integrations/hubspot",
-              "integrations/salesforce",
-              "integrations/zoho-crm",
-              "integrations/zapier",
-              "integrations/surveymonkey-qualtrics",
-              "integrations/other-integrations"
+              "HELP-CENTER/Integrations/Integration_Overview_9398629",
+              "HELP-CENTER/Integrations/HubSpot/HubSpot-Overview_9398863",
+              "HELP-CENTER/Integrations/Salesforce/Salesforce_Overview_9412953",
+              "HELP-CENTER/Integrations/Zoho CRM/Zoho_CRM_Overview_9423082",
+              "HELP-CENTER/Integrations/Connect_Plum_to_thousands_of_apps_using_Zapier_10225676",
+              "HELP-CENTER/Integrations/SurveyMonkey/SurveyMonkey_Overview_9403976",
+              "HELP-CENTER/Integrations/Other_Integrations_9428631"
             ]
           },
           {
             "group": "Plum Walkthrough Videos",
             "pages": [
-              "video-directory"
+              "HELP-CENTER/Product Walkthrough Videos/Plum_Product_Videos_11153103"
             ]
           },
           {
             "group": "Security & Compliance",
             "pages": [
-              "security/overview",
-              "security/data-privacy",
-              "security/certifications"
+              "HELP-CENTER/Security&Compliance/Information_Security_9481231",
+              "HELP-CENTER/Security&Compliance/Privacy_Compliance_10294163",
+              "HELP-CENTER/Security&Compliance/Certifications and Compliance/Others-Documents_9481234"
             ]
           },
           {
@@ -167,9 +167,9 @@
           {
             "group": "FAQs",
             "pages": [
-              "faqs/campaigns",
-              "faqs/integrations",
-              "faqs/account-management"
+              "HELP-CENTER/Campaigns/FAQs/Campaigns_FAQs_12391388",
+              "HELP-CENTER/Integrations/Integration_FAQs_12391679",
+              "HELP-CENTER/Account Administration/Account_Management_FAQs_12423061"
             ]
           }
         ]
